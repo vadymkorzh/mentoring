@@ -1,10 +1,8 @@
 using Asp.Versioning;
 using CatalogService.BLL.Services;
-using CatalogService.DAL.Services;
 using CatalogService.Infrastructure.EfCore;
 using CatalogService.Web.Authorization;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
-using Microsoft.AspNetCore.Authorization;
 
 var builder = WebApplication.CreateBuilder(args);
 
