@@ -1,18 +1,18 @@
 using System.Net;
 using System.Net.Http.Json;
 using CatalogService.Web.Dtos;
-using Microsoft.AspNetCore.Mvc.Testing;
 using Xunit;
 
 namespace CatalogService.Tests.IntegrationTests;
 
-public class CategoryEndpointsTests : IClassFixture<WebApplicationFactory<Program>>
+public class CategoryEndpointsTests : IClassFixture<TestWebApplicationFactory>
 {
     private readonly HttpClient _client;
 
-    public CategoryEndpointsTests(WebApplicationFactory<Program> factory)
+    public CategoryEndpointsTests(TestWebApplicationFactory factory)
     {
         _client = factory.CreateClient();
+        _client.DefaultRequestHeaders.Add(TestAuthHandler.RoleHeader, "Manager");
     }
 
     [Fact]
