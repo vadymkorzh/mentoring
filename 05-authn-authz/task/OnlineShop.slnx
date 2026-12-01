@@ -1,7 +1,4 @@
 <Solution>
-  <Folder Name="/Authorization/">
-    <File Path="spec.md" />
-  </Folder>
   <Folder Name="/CartService/">
     <Project Path="CartService/CartService.BLL/CartService.BLL.csproj" />
     <Project Path="CartService/CartService.DAL/CartService.DAL.csproj" />

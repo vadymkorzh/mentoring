@@ -1,7 +1,9 @@
 using Asp.Versioning;
 using CatalogService.BLL.Exceptions;
 using CatalogService.BLL.Services;
+using CatalogService.Web.Authorization;
 using CatalogService.Web.Dtos;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace CatalogService.Web.Controllers;
@@ -9,6 +11,7 @@ namespace CatalogService.Web.Controllers;
 [ApiController]
 [ApiVersion("1.0")]
 [Route("api/v{version:apiVersion}/products")]
+[Authorize]
 public class ProductController(ProductService productService) : ControllerBase
 {
     private readonly ProductService _productService = productService;
@@ -37,6 +40,7 @@ public class ProductController(ProductService productService) : ControllerBase
     }
 
     [HttpPost]
+    [Authorize(Policy = Policies.ManagerOnly)]
     public async Task<ActionResult<ProductDto>> Add(ProductRequest request)
     {
         var product = await _productService.AddAsync(request.ToEntity());
@@ -55,6 +59,7 @@ public class ProductController(ProductService productService) : ControllerBase
     }
 
     [HttpPut("{id:int}")]
+    [Authorize(Policy = Policies.ManagerOnly)]
     public async Task<IActionResult> Update(int id, ProductRequest request)
     {
         try
@@ -70,6 +75,7 @@ public class ProductController(ProductService productService) : ControllerBase
     }
 
     [HttpDelete("{id:int}")]
+    [Authorize(Policy = Policies.ManagerOnly)]
     public async Task<IActionResult> Delete(int id)
     {
         try

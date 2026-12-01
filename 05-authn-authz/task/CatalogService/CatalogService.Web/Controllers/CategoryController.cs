@@ -1,7 +1,9 @@
 ﻿using Asp.Versioning;
 using CatalogService.BLL.Exceptions;
 using CatalogService.BLL.Services;
+using CatalogService.Web.Authorization;
 using CatalogService.Web.Dtos;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace CatalogService.Web.Controllers;
@@ -9,7 +11,7 @@ namespace CatalogService.Web.Controllers;
 [ApiController]
 [ApiVersion("1.0")]
 [Route("api/v{version:apiVersion}/categories")]
-
+[Authorize]
 public class CategoryController(CategoryService categoryService) : ControllerBase
 {
     private readonly CategoryService _categoryService = categoryService;
@@ -38,6 +40,7 @@ public class CategoryController(CategoryService categoryService) : ControllerBas
     }
 
     [HttpPost]
+    [Authorize(Policy = Policies.ManagerOnly)]
     public async Task<ActionResult<CategoryDto>> Add(CategoryRequest request)
     {
         var category = await _categoryService.AddAsync(request.ToEntity());
@@ -56,6 +59,7 @@ public class CategoryController(CategoryService categoryService) : ControllerBas
     }
 
     [HttpPut("{id:int}")]
+    [Authorize(Policy = Policies.ManagerOnly)]
     public async Task<IActionResult> Update(int id, CategoryRequest request)
     {
         try
@@ -71,6 +75,7 @@ public class CategoryController(CategoryService categoryService) : ControllerBas
     }
 
     [HttpDelete("{id:int}")]
+    [Authorize(Policy = Policies.ManagerOnly)]
     public async Task<IActionResult> Delete(int id)
     {
         try

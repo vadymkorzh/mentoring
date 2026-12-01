@@ -2,6 +2,9 @@ using Asp.Versioning;
 using CatalogService.BLL.Services;
 using CatalogService.DAL.Services;
 using CatalogService.Infrastructure.EfCore;
+using CatalogService.Web.Authorization;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.AspNetCore.Authorization;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -27,9 +30,25 @@ builder.Services.AddEfCoreRepositories(builder.Configuration.GetConnectionString
 builder.Services.AddScoped<CategoryService>();
 builder.Services.AddScoped<ProductService>();
 
+builder.Services
+    .AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
+    .AddJwtBearer(options =>
+    {
+        options.Authority = builder.Configuration["IdentityServer:Authority"];
+        options.RequireHttpsMetadata = !builder.Environment.IsDevelopment();
+        options.TokenValidationParameters.ValidateAudience = false;
+        options.TokenValidationParameters.RoleClaimType = "role";
+    });
+
+builder.Services
+    .AddAuthorizationBuilder()
+    .AddPolicy(Policies.ManagerOnly, policy => policy.RequireRole(Roles.Manager));
+
 var app = builder.Build();
 
 app.UseHttpsRedirection();
+app.UseAuthentication();
+app.UseAuthorization();
 app.MapControllers();
 app.MapOpenApi().WithDocumentPerVersion();
 
