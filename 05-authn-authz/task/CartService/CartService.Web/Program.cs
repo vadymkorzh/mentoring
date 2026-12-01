@@ -3,6 +3,8 @@ using Asp.Versioning.ApiExplorer;
 using CartService.BLL;
 using CartService.DAL;
 using CartService.Infrastructure;
+using CartService.Web.Middleware;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Scalar.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -30,6 +32,18 @@ builder.Services.AddScoped<ICartRepository, LiteDbCartRepository>();
 builder.Services.AddScoped<CartManager>();
 builder.Services.AddHostedService<ProductUpdateListener>();
 
+builder.Services
+    .AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
+    .AddJwtBearer(options =>
+    {
+        options.Authority = builder.Configuration["IdentityServer:Authority"];
+        options.RequireHttpsMetadata = !builder.Environment.IsDevelopment();
+        options.TokenValidationParameters.ValidateAudience = false;
+        options.TokenValidationParameters.RoleClaimType = "role";
+    });
+
+builder.Services.AddAuthorization();
+
 var app = builder.Build();
 
 if (app.Environment.IsDevelopment())
@@ -47,6 +61,8 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+app.UseMiddleware<AccessTokenLoggingMiddleware>();
+app.UseAuthentication();
 app.UseAuthorization();
 app.MapControllers();
 

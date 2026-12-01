@@ -2,6 +2,7 @@
 using CartService.BLL;
 using CartService.DAL.Models;
 using CartService.Web.Dtos;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace CartService.Web.Controllers;
@@ -13,6 +14,7 @@ namespace CartService.Web.Controllers;
 [ApiVersion("1.0")]
 [ApiVersion("2.0")]
 [Route("api/v{version:apiVersion}/carts")]
+[Authorize]
 public partial class CartController(CartManager cartManager) : ControllerBase
 {
     private readonly CartManager _cartManager = cartManager;
