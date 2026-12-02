@@ -2,6 +2,7 @@ using Asp.Versioning;
 using CatalogService.BLL.Services;
 using CatalogService.Infrastructure.EfCore;
 using CatalogService.Web.Authorization;
+using CatalogService.Web.Middleware;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -34,6 +35,7 @@ builder.Services
     {
         options.Authority = builder.Configuration["IdentityServer:Authority"];
         options.RequireHttpsMetadata = !builder.Environment.IsDevelopment();
+        options.MapInboundClaims = false;
         options.TokenValidationParameters.ValidateAudience = false;
         options.TokenValidationParameters.RoleClaimType = "role";
     });
@@ -45,6 +47,7 @@ builder.Services
 var app = builder.Build();
 
 app.UseHttpsRedirection();
+app.UseMiddleware<AccessTokenLoggingMiddleware>();
 app.UseAuthentication();
 app.UseAuthorization();
 app.MapControllers();

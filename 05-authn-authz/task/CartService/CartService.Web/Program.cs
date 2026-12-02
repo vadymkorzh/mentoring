@@ -38,6 +38,7 @@ builder.Services
     {
         options.Authority = builder.Configuration["IdentityServer:Authority"];
         options.RequireHttpsMetadata = !builder.Environment.IsDevelopment();
+        options.MapInboundClaims = false;
         options.TokenValidationParameters.ValidateAudience = false;
         options.TokenValidationParameters.RoleClaimType = "role";
     });

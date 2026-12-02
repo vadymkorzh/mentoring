@@ -3,3 +3,4 @@
 ################################################################################
 
 /04-messaging/task/CartService/CartService.Web/cart-service.db
+/05-authn-authz/task/CartService/CartService.Web/cart-service.db
