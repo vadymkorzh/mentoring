@@ -1,18 +1,18 @@
 using System.Net;
 using System.Net.Http.Json;
 using CartService.Web.Dtos;
-using Microsoft.AspNetCore.Mvc.Testing;
 using Xunit;
 
 namespace CartService.Tests.IntegrationTests;
 
-public class CartEndpointsTests : IClassFixture<WebApplicationFactory<Program>>
+public class CartEndpointsTests : IClassFixture<TestWebApplicationFactory>
 {
     private readonly HttpClient _client;
 
-    public CartEndpointsTests(WebApplicationFactory<Program> factory)
+    public CartEndpointsTests(TestWebApplicationFactory factory)
     {
         _client = factory.CreateClient();
+        _client.DefaultRequestHeaders.Add(TestAuthHandler.RoleHeader, "Store customer");
     }
 
     [Fact]
