@@ -1,11 +1,15 @@
 using System.Net;
 using System.Net.Http.Headers;
 using System.Net.Http.Json;
+using CatalogService.Infrastructure.EfCore;
 using CatalogService.Web.Dtos;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc.Testing;
+using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.DependencyInjection.Extensions;
+using Microsoft.Extensions.Hosting;
 using Microsoft.IdentityModel.Tokens;
 using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
@@ -44,6 +48,9 @@ public class JwtRoleMappingTests(JwtRoleMappingTests.Factory factory) : IClassFi
 
     public class Factory : WebApplicationFactory<Program>
     {
+        private readonly string _connectionString =
+            $"Server=(localdb)\\MSSQLLocalDB;Database=CatalogServiceTests_{Guid.NewGuid():N};Trusted_Connection=True;TrustServerCertificate=True;";
+
         protected override void ConfigureWebHost(IWebHostBuilder builder)
         {
             builder.ConfigureServices(services =>
@@ -55,7 +62,34 @@ public class JwtRoleMappingTests(JwtRoleMappingTests.Factory factory) : IClassFi
                     options.TokenValidationParameters.ValidateAudience = false;
                     options.TokenValidationParameters.IssuerSigningKey = SigningKey;
                 });
+
+                services.RemoveAll<DbContextOptions<CatalogDbContext>>();
+                services.AddDbContext<CatalogDbContext>(options => options.UseSqlServer(_connectionString));
             });
+        }
+
+        protected override IHost CreateHost(IHostBuilder builder)
+        {
+            var host = base.CreateHost(builder);
+
+            using var scope = host.Services.CreateScope();
+            var context = scope.ServiceProvider.GetRequiredService<CatalogDbContext>();
+            context.Database.EnsureCreated();
+            TestDatabaseSeeder.SeedBaseCategory(context);
+
+            return host;
+        }
+
+        protected override void Dispose(bool disposing)
+        {
+            base.Dispose(disposing);
+
+            if (disposing)
+            {
+                using var context = new CatalogDbContext(
+                    new DbContextOptionsBuilder<CatalogDbContext>().UseSqlServer(_connectionString).Options);
+                context.Database.EnsureDeleted();
+            }
         }
     }
 }
