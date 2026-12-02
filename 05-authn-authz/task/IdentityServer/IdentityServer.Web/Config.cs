@@ -26,6 +26,7 @@ public static class Config
     [
         new ApiResource("onlineshop", "Online Shop API")
         {
+            ApiSecrets = { new Secret("onlineshop.introspection.secret".Sha256()) },
             Scopes = { OnlineShopApiScope },
             UserClaims = ["role", "permission"],
         },
