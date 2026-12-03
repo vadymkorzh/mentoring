@@ -2,9 +2,6 @@ using System.IdentityModel.Tokens.Jwt;
 
 namespace CartService.Web.Middleware;
 
-/// <summary>
-/// Logs identity access token details (subject, role, permissions, expiry) for every incoming request that carries one.
-/// </summary>
 public class AccessTokenLoggingMiddleware(RequestDelegate next, ILogger<AccessTokenLoggingMiddleware> logger)
 {
     private static readonly JwtSecurityTokenHandler TokenHandler = new();

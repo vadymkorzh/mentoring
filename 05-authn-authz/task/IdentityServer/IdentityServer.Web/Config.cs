@@ -39,8 +39,6 @@ public static class Config
             ClientId = "onlineshop.client",
             ClientSecrets = { new Secret("onlineshop.client.secret".Sha256()) },
 
-            // Resource Owner Password Credentials flow: used here so Catalog/Cart service clients
-            // can obtain tokens on behalf of a logged-in Manager/Store customer without a browser redirect.
             AllowedGrantTypes = GrantTypes.ResourceOwnerPassword,
 
             AllowedScopes =
