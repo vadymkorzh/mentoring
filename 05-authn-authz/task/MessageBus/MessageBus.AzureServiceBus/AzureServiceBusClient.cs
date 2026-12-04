@@ -43,7 +43,8 @@ public class AzureServiceBusClient : IMessageBusClient, IAsyncDisposable
         if (_receiver == null)
         {
             ServiceBusReceiver receiver = _sdkClient.CreateReceiver(_configuration.ProductUpdateQueue);
-            _receiver = new AzureServiceBusReceiver(receiver);
+            ServiceBusSender retrySender = _sdkClient.CreateSender(_configuration.ProductUpdateQueue);
+            _receiver = new AzureServiceBusReceiver(receiver, retrySender);
         }
 
         return _receiver;

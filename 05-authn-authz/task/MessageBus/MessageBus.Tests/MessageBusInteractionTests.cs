@@ -65,6 +65,10 @@ public class MessageBusInteractionTests
             }
 
             public Task AbandonMessageAsync(Message message) => Task.CompletedTask;
+
+            public Task ScheduleRetryAsync(Message message, TimeSpan delay, CancellationToken token = default) => Task.CompletedTask;
+
+            public Task DeadLetterMessageAsync(Message message, string reason, CancellationToken token = default) => Task.CompletedTask;
         }
     }
 }
