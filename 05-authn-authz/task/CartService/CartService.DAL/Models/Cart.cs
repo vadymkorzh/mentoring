@@ -10,6 +10,17 @@ public class Cart(string key)
 
     public void AddItem(CartItem item) => _items.Add(item);
 
+    public void UpdateItem(CartItem item)
+    {
+        int index = _items.FindIndex(i => i.Id == item.Id);
+        if (index < 0)
+        {
+            throw new KeyNotFoundException($"Cart item with id '{item.Id}' was not found in cart '{Key}'.");
+        }
+
+        _items[index] = item;
+    }
+
     public bool RemoveItem(int itemId)
     {
         int index = _items.FindIndex(i => i.Id == itemId);

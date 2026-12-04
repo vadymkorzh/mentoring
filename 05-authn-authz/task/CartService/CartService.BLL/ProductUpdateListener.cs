@@ -9,6 +9,9 @@ namespace CartService.BLL;
 
 public class ProductUpdateListener : BackgroundService
 {
+    private const int MaxRetryCount = 5;
+    private static readonly TimeSpan BaseRetryDelay = TimeSpan.FromSeconds(5);
+
     private readonly ILogger<ProductUpdateListener> _logger;
     private readonly IMessageBusReceiver _receiver;
     private readonly IServiceProvider _serviceProvider;
@@ -45,10 +48,23 @@ public class ProductUpdateListener : BackgroundService
 
                     await _receiver.CompleteMessageAsync(message);
                 }
-                catch (Exception)
+                catch (Exception ex)
                 {
-                    _logger.LogError("Error processing catalog update message {MessageID}", message.MessageId);
-                    await _receiver.AbandonMessageAsync(message);
+                    if (message.RetryCount >= MaxRetryCount)
+                    {
+                        _logger.LogError(ex,
+                            "Error processing catalog update message {MessageId} after {RetryCount} retries, dead-lettering it",
+                            message.MessageId, message.RetryCount);
+                        await _receiver.DeadLetterMessageAsync(message, ex.Message);
+                    }
+                    else
+                    {
+                        TimeSpan delay = BaseRetryDelay * Math.Pow(2, message.RetryCount);
+                        _logger.LogError(ex,
+                            "Error processing catalog update message {MessageId}, retrying in {Delay} (attempt {RetryCount} of {MaxRetryCount})",
+                            message.MessageId, delay, message.RetryCount + 1, MaxRetryCount);
+                        await _receiver.ScheduleRetryAsync(message, delay);
+                    }
                 }
             }
         }
@@ -65,7 +81,7 @@ public class ProductUpdateListener : BackgroundService
         {
             if (item.Id == productId)
             {
-                CartItem newItem = new()
+                CartItem updatedItem = new()
                 {
                     Id = item.Id,
                     Image = item.Image,
@@ -73,8 +89,7 @@ public class ProductUpdateListener : BackgroundService
                     Price = productUpdate.Price ?? item.Price,
                     Quantity = productUpdate.Amount ?? item.Quantity
                 };
-                await manager.RemoveItemFromCartAsync(cart.Key, item.Id);
-                await manager.AddItemToCartAsync(cart.Key, newItem);
+                await manager.UpdateCartItemAsync(cart.Key, updatedItem);
             }
         }
     }

@@ -23,6 +23,18 @@ public class CartManager(ICartRepository cartRepository)
         await _cartRepository.SaveCartAsync(cart);
     }
 
+    public async Task UpdateCartItemAsync(string cartKey, CartItem item)
+    {
+        Cart? cart = await _cartRepository.GetCartAsync(cartKey);
+        if (cart is null)
+        {
+            throw new KeyNotFoundException($"Cart with key '{cartKey}' was not found.");
+        }
+
+        cart.UpdateItem(item);
+        await _cartRepository.SaveCartAsync(cart);
+    }
+
     public async Task<bool> RemoveItemFromCartAsync(string cartKey, int itemId)
     {
         Cart? cart = await _cartRepository.GetCartAsync(cartKey);
