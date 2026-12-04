@@ -65,7 +65,7 @@ public class ProductUpdateListener : BackgroundService
         {
             if (item.Id == productId)
             {
-                CartItem newItem = new()
+                CartItem updatedItem = new()
                 {
                     Id = item.Id,
                     Image = item.Image,
@@ -73,8 +73,7 @@ public class ProductUpdateListener : BackgroundService
                     Price = productUpdate.Price ?? item.Price,
                     Quantity = productUpdate.Amount ?? item.Quantity
                 };
-                await manager.RemoveItemFromCartAsync(cart.Key, item.Id);
-                await manager.AddItemToCartAsync(cart.Key, newItem);
+                await manager.UpdateCartItemAsync(cart.Key, updatedItem);
             }
         }
     }
