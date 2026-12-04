@@ -1,10 +1,11 @@
 ﻿using Azure.Messaging.ServiceBus;
 using MessageBus.Core;
 using MessageBus.Core.Messages;
+using Microsoft.Extensions.Logging;
 
 namespace MessageBus.AzureServiceBus;
 
-internal class AzureServiceBusSender(ServiceBusSender sender) : IMessageBusSender, IAsyncDisposable
+internal class AzureServiceBusSender(ServiceBusSender sender, ILogger<ServiceBusSender> logger) : IMessageBusSender, IAsyncDisposable
 {
     private readonly ServiceBusSender _sender = sender;
 
@@ -15,8 +16,10 @@ internal class AzureServiceBusSender(ServiceBusSender sender) : IMessageBusSende
         {
             await _sender.SendMessageAsync(message);
         }
-        catch (ServiceBusException)
+        catch (ServiceBusException ex)
         {
+            logger.LogError(ex, "Failed to send product update message for product {ProductID}.",
+                update.ProductId);
             throw;
         }
     }

@@ -45,9 +45,9 @@ public class ProductUpdateListener : BackgroundService
 
                     await _receiver.CompleteMessageAsync(message);
                 }
-                catch (Exception)
+                catch (Exception ex)
                 {
-                    _logger.LogError("Error processing catalog update message {MessageID}", message.MessageId);
+                    _logger.LogError(ex, "Error processing catalog update message {MessageID}", message.MessageId);
                     await _receiver.AbandonMessageAsync(message);
                 }
             }
