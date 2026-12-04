@@ -1,5 +1,7 @@
 ﻿using Azure.Messaging.ServiceBus;
 using MessageBus.Core;
+using Microsoft.Extensions.Logging;
+using Microsoft.Extensions.Logging.Abstractions;
 
 namespace MessageBus.AzureServiceBus;
 
@@ -7,10 +9,11 @@ public class AzureServiceBusClient : IMessageBusClient, IAsyncDisposable
 {
     private readonly ServiceBusClient _sdkClient;
     private readonly AzureServiceBusClientConfiguration _configuration;
+    private readonly ILoggerFactory _loggerFactory;
     private AzureServiceBusSender? _sender;
     private AzureServiceBusReceiver? _receiver;
 
-    public AzureServiceBusClient(AzureServiceBusClientConfiguration configuration)
+    public AzureServiceBusClient(AzureServiceBusClientConfiguration configuration, ILoggerFactory? loggerFactory = null)
     {
         _sdkClient = configuration.ConnectionString is not null
             ? new ServiceBusClient(configuration.ConnectionString)
@@ -21,6 +24,7 @@ public class AzureServiceBusClient : IMessageBusClient, IAsyncDisposable
                 });
 
         _configuration = configuration;
+        _loggerFactory = loggerFactory ?? NullLoggerFactory.Instance;
     }
 
     public IMessageBusSender CreateSender()
@@ -28,7 +32,7 @@ public class AzureServiceBusClient : IMessageBusClient, IAsyncDisposable
         if (_sender == null)
         {
             ServiceBusSender sender = _sdkClient.CreateSender(_configuration.ProductUpdateQueue);
-            _sender = new AzureServiceBusSender(sender);
+            _sender = new AzureServiceBusSender(sender, _loggerFactory.CreateLogger<AzureServiceBusSender>());
         }
 
         return _sender;

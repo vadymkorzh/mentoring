@@ -5,9 +5,10 @@ using Microsoft.Extensions.Logging;
 
 namespace MessageBus.AzureServiceBus;
 
-internal class AzureServiceBusSender(ServiceBusSender sender, ILogger<ServiceBusSender> logger) : IMessageBusSender, IAsyncDisposable
+internal class AzureServiceBusSender(ServiceBusSender sender, ILogger<AzureServiceBusSender> logger) : IMessageBusSender, IAsyncDisposable
 {
     private readonly ServiceBusSender _sender = sender;
+    private readonly ILogger<AzureServiceBusSender> _logger = logger;
 
     public async Task SendProductUpdateAsync(ProductUpdate update)
     {
@@ -18,8 +19,7 @@ internal class AzureServiceBusSender(ServiceBusSender sender, ILogger<ServiceBus
         }
         catch (ServiceBusException ex)
         {
-            logger.LogError(ex, "Failed to send product update message for product {ProductID}.",
-                update.ProductId);
+            _logger.LogError(ex, "Failed to send product update message for product {ProductId}.", update.ProductId);
             throw;
         }
     }

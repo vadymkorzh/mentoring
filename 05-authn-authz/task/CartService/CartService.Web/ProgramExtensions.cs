@@ -1,6 +1,7 @@
 ﻿using Azure.Identity;
 using MessageBus.AzureServiceBus;
 using MessageBus.Core;
+using Microsoft.Extensions.Logging;
 
 namespace Microsoft.Extensions.DependencyInjection;
 
@@ -23,7 +24,8 @@ public static class ProgramExtensions
                     ProductUpdateQueue = productUpdateQueue,
                     Credential = new AzureCliCredential()
                 };
-                services.AddSingleton<IMessageBusClient, AzureServiceBusClient>(services => new AzureServiceBusClient(clientConfig));
+                services.AddSingleton<IMessageBusClient, AzureServiceBusClient>(services =>
+                    new AzureServiceBusClient(clientConfig, services.GetRequiredService<ILoggerFactory>()));
 
                 return;
             }
