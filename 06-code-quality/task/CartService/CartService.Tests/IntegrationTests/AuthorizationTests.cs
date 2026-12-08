@@ -3,14 +3,9 @@ using Xunit;
 
 namespace CartService.Tests.IntegrationTests;
 
-public class AuthorizationTests : IClassFixture<TestWebApplicationFactory>
+public class AuthorizationTests(TestWebApplicationFactory factory) : IClassFixture<TestWebApplicationFactory>
 {
-    private readonly TestWebApplicationFactory _factory;
-
-    public AuthorizationTests(TestWebApplicationFactory factory)
-    {
-        _factory = factory;
-    }
+    private readonly TestWebApplicationFactory _factory = factory;
 
     [Fact]
     public async Task GetCart_WithoutToken_ReturnsUnauthorized()

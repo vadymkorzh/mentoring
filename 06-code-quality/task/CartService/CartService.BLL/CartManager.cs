@@ -12,7 +12,7 @@ public class CartManager(ICartRepository cartRepository)
     public async Task<IList<CartItem>?> GetCartItemsAsync(string cartKey)
     {
         Cart? cart = await _cartRepository.GetCartAsync(cartKey);
-        
+
         return cart?.GetItems();
     }
 

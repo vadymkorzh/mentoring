@@ -14,7 +14,7 @@ public class Product : IEntity
     public string? ImageUri { get; set; }
 
     public int CategoryId { get; set; }
-    
+
     public decimal Price { get; set; }
 
     [Range(1, int.MaxValue)]

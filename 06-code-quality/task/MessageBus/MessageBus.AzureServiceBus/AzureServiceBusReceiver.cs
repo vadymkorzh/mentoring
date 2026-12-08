@@ -1,8 +1,8 @@
-﻿using Azure.Messaging.ServiceBus;
+﻿using System.Collections.Concurrent;
+using System.Runtime.CompilerServices;
+using Azure.Messaging.ServiceBus;
 using MessageBus.Core;
 using MessageBus.Core.Messages;
-using System.Collections.Concurrent;
-using System.Runtime.CompilerServices;
 
 namespace MessageBus.AzureServiceBus;
 

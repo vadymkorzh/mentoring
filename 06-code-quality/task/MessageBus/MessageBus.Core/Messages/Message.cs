@@ -6,7 +6,7 @@ public class Message
     public int RetryCount { get; init; }
 }
 
-public class Message<T> : Message where T: MessagePayload
+public class Message<T> : Message where T : MessagePayload
 {
     public required T Payload { get; init; }
 }

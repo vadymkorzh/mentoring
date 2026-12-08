@@ -34,21 +34,21 @@ public class InMemoryRepository<T> : IRepository<T> where T : class, IEntity
     {
         entity.Id = Interlocked.Increment(ref _nextId);
         _entities[entity.Id] = entity;
-        
+
         return Task.FromResult(entity);
     }
 
     public Task UpdateAsync(T entity)
     {
         _entities[entity.Id] = entity;
-        
+
         return Task.CompletedTask;
     }
 
     public Task DeleteAsync(int id)
     {
         _entities.TryRemove(id, out _);
-        
+
         return Task.CompletedTask;
     }
 }

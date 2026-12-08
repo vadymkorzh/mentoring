@@ -14,7 +14,7 @@ public class EfRepository<T>(CatalogDbContext context) : IRepository<T> where T 
     public async Task<PagedResult<T>> ListAsync(int page, int pageSize, Func<T, bool>? filter = null)
     {
         int count = await context.Set<T>().CountAsync();
-        
+
         IEnumerable<T> items = context.Set<T>();
         if (filter != null)
         {

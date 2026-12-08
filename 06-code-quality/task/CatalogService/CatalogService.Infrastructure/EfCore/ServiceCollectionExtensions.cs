@@ -10,7 +10,7 @@ public static class ServiceCollectionExtensions
     {
         services.AddDbContext<CatalogDbContext>(options => options.UseSqlServer(connectionString));
         services.AddScoped(typeof(IRepository<>), typeof(EfRepository<>));
-        
+
         return services;
     }
 }
