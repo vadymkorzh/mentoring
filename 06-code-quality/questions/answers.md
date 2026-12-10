@@ -24,7 +24,13 @@ In any case, static analysis findings should be treated as inputs for human revi
 
 ### 3. How to ensure every team member will follow a style guide? How to apply style guide for the legacy projects?
 
+To ensure code quality standard adherence, it is necessary to set up appropriate tools (formatter, linter, secret scanner) and put their config under source control for visibility and traceablity of changes.
 
+Secondly, additional checks can be incorporated into CI pipeline; these checks should serve as quality gates and block low quality code from being merged into main branches. 
+
+Lastly, it is proven that vast and long style guides don't work. It is better to automate everything that is possible and keep only the rest of conventions and guidelines in written form.
+
+For the legacy projects, introduction of new style guide rule sets may be quite disturbing. It is better to add style fixes incrementally and separately from feature development and bugfixes. And the focus should be on code changed and updated often. More stable code changes may be posponed.
 
 ### 4. Which are the pros and cons of the SonarQube analyzer? Think of a criterion to use it on a project?
 
