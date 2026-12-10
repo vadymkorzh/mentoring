@@ -49,3 +49,9 @@ Cons:
 A big, multilingual project with a requirement to keep code quality in one place, in uniform manner - it is a good fit for SonarQube utilization. Leaner systems with fewer technologies in use and scarce budgets may be worse matches for the tool.
 
 ### 5. What are the quality gates?
+
+Quality gates are checkpoints in the delivery process which may stop the process from merging, deploying or releaseing until agreed standards and conventions are met.
+
+This technique (usually automated) lets software developers ensure the quality of their work early, while the code is still not in production.
+
+A good practice to make the quality gates fast while keeping a backdoor plan to override them in case of urgent changes to introduce.
