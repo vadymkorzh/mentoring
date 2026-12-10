@@ -16,7 +16,11 @@ There are several key code quality metrics applied in the industry:
 
 ### 2. What are the goals of static code analysis? How many code analyzers can be used on a project?
 
+Static analysis processes source code in order to find code smells, anti-patterns, logical errors, security vulnerabilities before runtime. In addition, code style checks and compliance analysis may be performed at this stage.
 
+The number of static analyzers is limited only by common sense and budget. Keeping its count around 3-6 tools for a monolingual repository is a norm, this figure grows if there are different technologies used in the solution. As a bare minimum, there should be a formatting/code style analyzer, security scanner, linter, secret scanner.
+
+In any case, static analysis findings should be treated as inputs for human review due to proliferate false positives produced by the tools.
 
 ### 3. How to ensure every team member will follow a style guide? How to apply style guide for the legacy projects?
 
