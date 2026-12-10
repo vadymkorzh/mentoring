@@ -1,6 +1,18 @@
 ### 1. Which NFRs are affected by the code quality? What are the code quality metrics?
 
+Code quality affects the following non-functional requirements:
 
+- Readability and maintainability: high-quality code is much easier to understand, change, and maintain.
+- Performance: best practices make high-quality code performant.
+- Security: security-first approach lets the solution avoid vulnerabilities.
+
+There are several key code quality metrics applied in the industry:
+
+- Cyclomatic and cognitive complexity (reflects how easy it is to test and understand the system)
+- Coupling and cohesion (low coupling and high cohesion is a goal)
+- Code coverage (80%+ of code covered by unit tests is a desired baseline)
+- Vulnerability count/severity (accounts for first- and third-party code)
+- Code churn (if high, it's a sign that the requirements are not clear)
 
 ### 2. What are the goals of static code analysis? How many code analyzers can be used on a project?
 
