@@ -34,6 +34,18 @@ For the legacy projects, introduction of new style guide rule sets may be quite 
 
 ### 4. Which are the pros and cons of the SonarQube analyzer? Think of a criterion to use it on a project?
 
+SonarQube pros:
 
+- Multi-language support (dozens of techologies)
+- Universality (all major analysis types under one hood)
+- Security scanner included in the free tier
+
+Cons:
+
+- Free version is provisioned only in self-hosted mode (additional maintenance burden)
+- Many useful features are included only in paid tiers
+- Specialized tools (linters, formatters) are often better in their results than generalized SonarQube
+
+A big, multilingual project with a requirement to keep code quality in one place, in uniform manner - it is a good fit for SonarQube utilization. Leaner systems with fewer technologies in use and scarce budgets may be worse matches for the tool.
 
 ### 5. What are the quality gates?
