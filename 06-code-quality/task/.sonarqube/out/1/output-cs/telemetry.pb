@@ -1,1 +1,0 @@
-ŒRC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.DAL\CatalogService.DAL.csprojòCSharp14

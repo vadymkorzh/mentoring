@@ -1,1 +1,0 @@
-‚RuC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\MessageBus\MessageBus.Core\MessageBus.Core.csprojòCSharp14

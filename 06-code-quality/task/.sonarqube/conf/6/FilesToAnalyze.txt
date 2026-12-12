@@ -1,2 +1,0 @@
-﻿C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CartService\CartService.BLL\CartManager.cs
-C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CartService\CartService.BLL\ProductUpdateListener.cs

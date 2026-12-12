@@ -1,7 +1,0 @@
-﻿C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\MessageBus\MessageBus.AzureServiceBus.Tests\IntegrationTests\AzureServiceBusClientTests.cs
-C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\MessageBus\MessageBus.AzureServiceBus.Tests\UnitTests\AzureServiceBusClientTests.cs
-C:\Users\VadymKorzh\.nuget\packages\microsoft.net.test.sdk\18.11.0\build\net8.0\Microsoft.NET.Test.Sdk.Program.cs
-C:\Users\VadymKorzh\.nuget\packages\microsoft.testplatform.testhost\18.11.0\build\net8.0\x64\testhost.exe
-C:\Users\VadymKorzh\.nuget\packages\microsoft.testplatform.testhost\18.11.0\build\net8.0\x64\testhost.dll
-C:\Users\VadymKorzh\.nuget\packages\xunit.runner.visualstudio\4.0.1\build\net8.0\xunit.abstractions.dll
-C:\Users\VadymKorzh\.nuget\packages\xunit.runner.visualstudio\4.0.1\build\net8.0\xunit.runner.visualstudio.testadapter.dll

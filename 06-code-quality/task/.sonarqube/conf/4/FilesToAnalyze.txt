@@ -1,4 +1,0 @@
-﻿C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\MessageBus\MessageBus.AzureServiceBus\AzureServiceBusClient.cs
-C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\MessageBus\MessageBus.AzureServiceBus\AzureServiceBusClientConfiguration.cs
-C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\MessageBus\MessageBus.AzureServiceBus\AzureServiceBusReceiver.cs
-C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\MessageBus\MessageBus.AzureServiceBus\AzureServiceBusSender.cs

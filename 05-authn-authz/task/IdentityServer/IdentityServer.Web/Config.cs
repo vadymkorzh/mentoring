@@ -39,20 +39,7 @@ public static class Config
             ClientId = "onlineshop.client",
             ClientSecrets = { new Secret("onlineshop.client.secret".Sha256()) },
 
-            AllowedGrantTypes = GrantTypes.Code,
-            RequirePkce = true,
-            RequireConsent = false,
-
-            RedirectUris =
-            {
-                "https://localhost:7169/scalar/oauth2-redirect",
-                "https://localhost:7216/scalar/oauth2-redirect",
-            },
-            PostLogoutRedirectUris =
-            {
-                "https://localhost:7169/",
-                "https://localhost:7216/",
-            },
+            AllowedGrantTypes = GrantTypes.ResourceOwnerPassword,
 
             AllowedScopes =
             {

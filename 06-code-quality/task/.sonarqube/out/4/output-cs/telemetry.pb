@@ -1,1 +1,0 @@
-™R‹C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\MessageBus\MessageBus.AzureServiceBus\MessageBus.AzureServiceBus.csprojòCSharp14

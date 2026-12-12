@@ -1,3 +1,0 @@
-﻿C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CartService\CartService.DAL\ICartRepository.cs
-C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CartService\CartService.DAL\Models\Cart.cs
-C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CartService\CartService.DAL\Models\CartItem.cs

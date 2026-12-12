@@ -1,6 +1,0 @@
-﻿C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\MessageBus\MessageBus.Core\IMessageBusClient.cs
-C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\MessageBus\MessageBus.Core\IMessageBusReceiver.cs
-C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\MessageBus\MessageBus.Core\IMessageBusSender.cs
-C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\MessageBus\MessageBus.Core\Messages\Message.cs
-C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\MessageBus\MessageBus.Core\Messages\MessagePayload.cs
-C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\MessageBus\MessageBus.Core\Messages\ProductUpdate.cs

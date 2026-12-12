@@ -1,1 +1,0 @@
-ƒRvC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CartService\CartService.Web\CartService.Web.csprojòCSharp14

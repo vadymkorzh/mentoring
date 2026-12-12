@@ -1,8 +1,0 @@
-{
-  "CartService.BLL, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.BLL",
-  "CartService.DAL, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.DAL",
-  "CartService.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Infrastructure",
-  "CartService.Web, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web",
-  "MessageBus.AzureServiceBus, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus",
-  "MessageBus.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.Core"
-}
