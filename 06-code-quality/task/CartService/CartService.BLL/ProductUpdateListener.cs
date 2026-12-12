@@ -48,7 +48,7 @@ public class ProductUpdateListener(
                         _logger.LogError(ex,
                             "Error processing catalog update message {MessageId} after {RetryCount} retries, dead-lettering it",
                             message.MessageId, message.RetryCount);
-                        await _receiver.DeadLetterMessageAsync(message, ex.Message);
+                        await _receiver.DeadLetterMessageAsync(message, ex.Message, stoppingToken);
                     }
                     else
                     {
@@ -56,7 +56,7 @@ public class ProductUpdateListener(
                         _logger.LogError(ex,
                             "Error processing catalog update message {MessageId}, retrying in {Delay} (attempt {RetryCount} of {MaxRetryCount})",
                             message.MessageId, delay, message.RetryCount + 1, MaxRetryCount);
-                        await _receiver.ScheduleRetryAsync(message, delay);
+                        await _receiver.ScheduleRetryAsync(message, delay, stoppingToken);
                     }
                 }
             }
