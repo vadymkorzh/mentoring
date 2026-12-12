@@ -39,7 +39,8 @@ builder.Services
         options.Authority = builder.Configuration["IdentityServer:Authority"];
         options.RequireHttpsMetadata = !builder.Environment.IsDevelopment();
         options.MapInboundClaims = false;
-        options.TokenValidationParameters.ValidateAudience = false;
+        options.TokenValidationParameters.ValidateAudience = true;
+        options.TokenValidationParameters.ValidAudience = builder.Configuration["IdentityServer:ApiResourceName"];
         options.TokenValidationParameters.RoleClaimType = "role";
     });
 
@@ -62,8 +63,8 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
-app.UseMiddleware<AccessTokenLoggingMiddleware>();
 app.UseAuthentication();
+app.UseMiddleware<AccessTokenLoggingMiddleware>();
 app.UseAuthorization();
 app.MapControllers();
 

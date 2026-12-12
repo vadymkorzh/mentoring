@@ -3,6 +3,7 @@ using IdentityServer.Web;
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddOpenApi();
+builder.Services.AddRazorPages();
 
 builder.Services
     .AddIdentityServer()
@@ -20,5 +21,6 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseIdentityServer();
+app.MapRazorPages();
 
 app.Run();
