@@ -62,8 +62,8 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
-app.UseMiddleware<AccessTokenLoggingMiddleware>();
 app.UseAuthentication();
+app.UseMiddleware<AccessTokenLoggingMiddleware>();
 app.UseAuthorization();
 app.MapControllers();
 
