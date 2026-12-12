@@ -53,6 +53,4 @@ app.UseAuthorization();
 app.MapControllers();
 app.MapOpenApi().WithDocumentPerVersion();
 
-app.Run();
-
-public partial class Program;
+await app.RunAsync();
