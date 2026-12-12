@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ProjectInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.sonarsource.com/msbuild/integration/2015/1">
+  <ProjectName>CartService.BLL</ProjectName>
+  <ProjectLanguage>C#</ProjectLanguage>
+  <ProjectType>Product</ProjectType>
+  <ProjectGuid>dff5033a-c510-1bca-71db-21ec5349d26c</ProjectGuid>
+  <FullPath>C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CartService\CartService.BLL\CartService.BLL.csproj</FullPath>
+  <IsExcluded>false</IsExcluded>
+  <AnalysisResultFiles>
+    <AnalysisResultFile Id="FilesToAnalyze" Location="C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\.sonarqube\conf\6\FilesToAnalyze.txt" />
+  </AnalysisResultFiles>
+  <AnalysisSettings>
+    <Property Name="sonar.cs.roslyn.reportFilePaths">C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\.sonarqube\out\6\Issues.json</Property>
+    <Property Name="sonar.cs.analyzer.projectOutPaths">C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\.sonarqube\out\6</Property>
+    <Property Name="sonar.cs.scanner.telemetry">C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\.sonarqube\out\6\Telemetry.json</Property>
+  </AnalysisSettings>
+  <Configuration>Debug</Configuration>
+  <Platform>AnyCPU</Platform>
+  <TargetFramework>net10.0</TargetFramework>
+</ProjectInfo>

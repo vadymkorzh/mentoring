@@ -1,0 +1,1 @@
+šRŒC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CartService\CartService.Infrastructure\CartService.Infrastructure.csprojòCSharp14

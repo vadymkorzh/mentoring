@@ -1,0 +1,3 @@
+﻿C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.Infrastructure\EfCore\CatalogDbContext.cs
+C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.Infrastructure\EfCore\EfRepository.cs
+C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.Infrastructure\EfCore\ServiceCollectionExtensions.cs

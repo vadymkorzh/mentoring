@@ -1,0 +1,15 @@
+õ
+èC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.Tests\obj\Debug\net10.0\Microsoft.AspNetCore.OpenApi.SourceGenerators\Microsoft.AspNetCore.OpenApi.SourceGenerators.XmlCommentGenerator\OpenApiXmlCommentSupport.generated.csutf-8™
+ûC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.Tests\obj\Debug\net10.0\CatalogService.Tests.AssemblyInfo.csutf-8¨
+†C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.Tests\obj\Debug\net10.0\CatalogService.Tests.GlobalUsings.g.csutf-8µ
+©C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.Tests\obj\Debug\net10.0\.NETCoreApp,Version=v10.0.AssemblyAttributes.csutf-8É
+xC:\Users\VadymKorzh\.nuget\packages\microsoft.net.test.sdk\17.12.0\build\netcoreapp3.1\Microsoft.NET.Test.Sdk.Program.csutf-8í
+àC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.Tests\UnitTests\ProductServiceTests.csutf-8ì
+âC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.Tests\UnitTests\CategoryServiceTests.csutf-8ü
+ïC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.Tests\IntegrationTests\TestWebApplicationFactory.csutf-8ò
+éC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.Tests\IntegrationTests\TestDatabaseSeeder.csutf-8ï
+ãC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.Tests\IntegrationTests\TestAuthHandler.csutf-8õ
+ëC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.Tests\IntegrationTests\ProductEndpointsTests.csutf-8ô
+èC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.Tests\IntegrationTests\JwtRoleMappingTests.csutf-8ú
+íC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.Tests\IntegrationTests\CategoryEndpointsTests.csutf-8ò
+éC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.Tests\IntegrationTests\AuthorizationTests.csutf-8

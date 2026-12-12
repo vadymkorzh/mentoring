@@ -1,0 +1,1 @@
+ŒRC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\IdentityServer\IdentityServer.Web\IdentityServer.Web.csprojòCSharp14

@@ -1,0 +1,6 @@
+﻿C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.DAL\Models\Category.cs
+C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.DAL\Models\IEntity.cs
+C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.DAL\Models\PagedResult.cs
+C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.DAL\Models\Product.cs
+C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.DAL\Services\InMemoryRepository.cs
+C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.DAL\Services\IRepository.cs

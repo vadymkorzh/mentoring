@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ProjectInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.sonarsource.com/msbuild/integration/2015/1">
+  <ProjectName>MessageBus.AzureServiceBus.Tests</ProjectName>
+  <ProjectLanguage>C#</ProjectLanguage>
+  <ProjectType>Test</ProjectType>
+  <ProjectGuid>1c320cec-a867-d94c-013f-1a815ec1efda</ProjectGuid>
+  <FullPath>C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\MessageBus\MessageBus.AzureServiceBus.Tests\MessageBus.AzureServiceBus.Tests.csproj</FullPath>
+  <IsExcluded>false</IsExcluded>
+  <AnalysisResultFiles>
+    <AnalysisResultFile Id="FilesToAnalyze" Location="C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\.sonarqube\conf\10\FilesToAnalyze.txt" />
+  </AnalysisResultFiles>
+  <AnalysisSettings>
+    <Property Name="sonar.cs.roslyn.reportFilePaths">C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\.sonarqube\out\10\Issues.json</Property>
+    <Property Name="sonar.cs.analyzer.projectOutPaths">C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\.sonarqube\out\10</Property>
+    <Property Name="sonar.cs.scanner.telemetry">C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\.sonarqube\out\10\Telemetry.json</Property>
+  </AnalysisSettings>
+  <Configuration>Debug</Configuration>
+  <Platform>AnyCPU</Platform>
+  <TargetFramework>net10.0</TargetFramework>
+</ProjectInfo>

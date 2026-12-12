@@ -1,0 +1,1 @@
+‘RƒC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.Tests\CatalogService.Tests.csprojòCSharp14

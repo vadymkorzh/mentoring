@@ -1,0 +1,16 @@
+﻿C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CartService\CartService.Web\Controllers\CartControllerV1.cs
+C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CartService\CartService.Web\Controllers\CartControllerV2.cs
+C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CartService\CartService.Web\Dtos\CartDto.cs
+C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CartService\CartService.Web\Dtos\CartItemDto.cs
+C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CartService\CartService.Web\Dtos\CartMappingExtensions.cs
+C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CartService\CartService.Web\Middleware\AccessTokenLoggingMiddleware.cs
+C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CartService\CartService.Web\Program.cs
+C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CartService\CartService.Web\ProgramExtensions.cs
+C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CartService\CartService.Web\obj\Debug\net10.0\CartService.Web.GlobalUsings.g.cs
+C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CartService\CartService.Web\obj\Debug\net10.0\.NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CartService\CartService.Web\obj\Debug\net10.0\CartService.Web.AssemblyInfo.cs
+C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CartService\CartService.Web\obj\Debug\net10.0\CartService.Web.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CartService\CartService.Web\appsettings.Development.json
+C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CartService\CartService.Web\appsettings.json
+C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CartService\CartService.Web\cart-service.db
+C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CartService\CartService.Web\Properties\launchSettings.json

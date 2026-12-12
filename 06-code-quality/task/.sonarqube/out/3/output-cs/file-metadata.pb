@@ -1,0 +1,11 @@
+ï
+âC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\IdentityServer\IdentityServer.Web\obj\Debug\net10.0\Microsoft.AspNetCore.App.SourceGenerators\Microsoft.AspNetCore.SourceGenerators.PublicProgramSourceGenerator\PublicTopLevelProgram.Generated.g.csutf-8ô
+çC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\IdentityServer\IdentityServer.Web\obj\Debug\net10.0\Microsoft.AspNetCore.OpenApi.SourceGenerators\Microsoft.AspNetCore.OpenApi.SourceGenerators.XmlCommentGenerator\OpenApiXmlCommentSupport.generated.csutf-8π
+≠C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\IdentityServer\IdentityServer.Web\obj\Debug\net10.0\IdentityServer.Web.MvcApplicationPartsAssemblyInfo.csutf-8¶
+öC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\IdentityServer\IdentityServer.Web\obj\Debug\net10.0\IdentityServer.Web.AssemblyInfo.csutf-8≥
+ßC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\IdentityServer\IdentityServer.Web\obj\Debug\net10.0\.NETCoreApp,Version=v10.0.AssemblyAttributes.csutf-8®
+úC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\IdentityServer\IdentityServer.Web\obj\Debug\net10.0\IdentityServer.Web.GlobalUsings.g.csutf-8{
+rC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\IdentityServer\IdentityServer.Web\TestUsers.csutf-8w
+nC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\IdentityServer\IdentityServer.Web\Roles.csutf-8y
+pC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\IdentityServer\IdentityServer.Web\Program.csutf-8x
+oC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\IdentityServer\IdentityServer.Web\Config.csutf-8

@@ -1,0 +1,652 @@
+{
+  "scannerProperties": [
+    {
+      "key": "sonar.scanner.app",
+      "value": "ScannerMSBuild"
+    },
+    {
+      "key": "sonar.scanner.appVersion",
+      "value": "12.1"
+    },
+    {
+      "key": "sonar.scanner.bootstrapStartTime",
+      "value": "1797105111000"
+    },
+    {
+      "key": "sonar.projectKey",
+      "value": "OnlineShop"
+    },
+    {
+      "key": "sonar.working.directory",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\.sonar"
+    },
+    {
+      "key": "sonar.projectBaseDir",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task"
+    },
+    {
+      "key": "sonar.pullrequest.cache.basepath",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task"
+    },
+    {
+      "key": "sonar.sources",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.vs\\OnlineShop.slnx\\config\\applicationhost.config,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.vs\\OnlineShop.slnx\\v18\\DocumentLayout.backup.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.vs\\OnlineShop.slnx\\v18\\DocumentLayout.json"
+    },
+    {
+      "key": "sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "sonar.modules",
+      "value": "CEB6842A-1E8A-B08C-6146-4F8B567C3702,DE38B464-164E-D080-C36F-DE36D9547A43,1C320CEC-A867-D94C-013F-1A815EC1EFDA,5EAF367F-0200-B4E4-ED15-476EBD2D6F48,25DCA6C0-15D3-082F-B557-442C687FC340,93C244AF-A2A5-C7ED-FE54-DFCA93BC4D6F,AC6748A4-F886-5E9C-DB43-1D7B29EB90D8,CB1957DD-DCB4-8F4D-3F25-973F4081F061,3F887699-7205-FD4F-8689-57DDD4C2C56E,B1040991-CD10-BDF8-9D5C-CAC0E0822183,C32A4B3D-4193-D774-EDED-4CAEBC8A68EA,DFF5033A-C510-1BCA-71DB-21EC5349D26C,6F14EBDE-8913-ADC8-FCC6-EE04146944C3,2D4D4F78-DE13-4E4F-A89D-1B50A817DF56,63846284-E699-4A05-9401-E133ABF31654"
+    },
+    {
+      "key": "CEB6842A-1E8A-B08C-6146-4F8B567C3702.sonar.projectKey",
+      "value": "OnlineShop:CEB6842A-1E8A-B08C-6146-4F8B567C3702"
+    },
+    {
+      "key": "CEB6842A-1E8A-B08C-6146-4F8B567C3702.sonar.projectName",
+      "value": "MessageBus.Core"
+    },
+    {
+      "key": "CEB6842A-1E8A-B08C-6146-4F8B567C3702.sonar.projectBaseDir",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.Core"
+    },
+    {
+      "key": "CEB6842A-1E8A-B08C-6146-4F8B567C3702.sonar.working.directory",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\.sonar\\mod0"
+    },
+    {
+      "key": "CEB6842A-1E8A-B08C-6146-4F8B567C3702.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "CEB6842A-1E8A-B08C-6146-4F8B567C3702.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "CEB6842A-1E8A-B08C-6146-4F8B567C3702.sonar.sources",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.Core\\IMessageBusClient.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.Core\\IMessageBusReceiver.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.Core\\IMessageBusSender.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.Core\\Messages\\Message.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.Core\\Messages\\MessagePayload.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.Core\\Messages\\ProductUpdate.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.Core\\obj\\MessageBus.Abstractions.csproj.nuget.dgspec.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.Core\\obj\\MessageBus.Core.csproj.nuget.dgspec.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.Core\\obj\\project.assets.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.Core\\bin\\Debug\\net10.0\\MessageBus.Core.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.Core\\obj\\Debug\\net10.0\\MessageBus.Core.sourcelink.json"
+    },
+    {
+      "key": "CEB6842A-1E8A-B08C-6146-4F8B567C3702.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\0"
+    },
+    {
+      "key": "CEB6842A-1E8A-B08C-6146-4F8B567C3702.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\0\\Issues.json"
+    },
+    {
+      "key": "CEB6842A-1E8A-B08C-6146-4F8B567C3702.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\0\\Telemetry.json"
+    },
+    {
+      "key": "DE38B464-164E-D080-C36F-DE36D9547A43.sonar.projectKey",
+      "value": "OnlineShop:DE38B464-164E-D080-C36F-DE36D9547A43"
+    },
+    {
+      "key": "DE38B464-164E-D080-C36F-DE36D9547A43.sonar.projectName",
+      "value": "CatalogService.DAL"
+    },
+    {
+      "key": "DE38B464-164E-D080-C36F-DE36D9547A43.sonar.projectBaseDir",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.DAL"
+    },
+    {
+      "key": "DE38B464-164E-D080-C36F-DE36D9547A43.sonar.working.directory",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\.sonar\\mod1"
+    },
+    {
+      "key": "DE38B464-164E-D080-C36F-DE36D9547A43.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "DE38B464-164E-D080-C36F-DE36D9547A43.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "DE38B464-164E-D080-C36F-DE36D9547A43.sonar.sources",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.DAL\\obj\\CatalogService.DAL.csproj.nuget.dgspec.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.DAL\\obj\\project.assets.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.DAL\\bin\\Debug\\net10.0\\CatalogService.DAL.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.DAL\\obj\\Debug\\net10.0\\CatalogService.DAL.sourcelink.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.DAL\\Models\\Category.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.DAL\\Models\\IEntity.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.DAL\\Models\\PagedResult.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.DAL\\Models\\Product.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.DAL\\Services\\InMemoryRepository.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.DAL\\Services\\IRepository.cs"
+    },
+    {
+      "key": "DE38B464-164E-D080-C36F-DE36D9547A43.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\1"
+    },
+    {
+      "key": "DE38B464-164E-D080-C36F-DE36D9547A43.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\1\\Issues.json"
+    },
+    {
+      "key": "DE38B464-164E-D080-C36F-DE36D9547A43.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\1\\Telemetry.json"
+    },
+    {
+      "key": "1C320CEC-A867-D94C-013F-1A815EC1EFDA.sonar.projectKey",
+      "value": "OnlineShop:1C320CEC-A867-D94C-013F-1A815EC1EFDA"
+    },
+    {
+      "key": "1C320CEC-A867-D94C-013F-1A815EC1EFDA.sonar.projectName",
+      "value": "MessageBus.AzureServiceBus.Tests"
+    },
+    {
+      "key": "1C320CEC-A867-D94C-013F-1A815EC1EFDA.sonar.projectBaseDir",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus.Tests"
+    },
+    {
+      "key": "1C320CEC-A867-D94C-013F-1A815EC1EFDA.sonar.working.directory",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\.sonar\\mod2"
+    },
+    {
+      "key": "1C320CEC-A867-D94C-013F-1A815EC1EFDA.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "1C320CEC-A867-D94C-013F-1A815EC1EFDA.sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "1C320CEC-A867-D94C-013F-1A815EC1EFDA.sonar.tests",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus.Tests\\obj\\MessageBus.AzureServiceBus.Tests.csproj.nuget.dgspec.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus.Tests\\obj\\project.assets.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus.Tests\\bin\\Debug\\net10.0\\MessageBus.AzureServiceBus.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus.Tests\\bin\\Debug\\net10.0\\MessageBus.AzureServiceBus.Tests.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus.Tests\\bin\\Debug\\net10.0\\MessageBus.AzureServiceBus.Tests.runtimeconfig.dev.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus.Tests\\bin\\Debug\\net10.0\\MessageBus.AzureServiceBus.Tests.runtimeconfig.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus.Tests\\bin\\Debug\\net10.0\\MessageBus.Core.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus.Tests\\bin\\Debug\\net10.0\\MvcTestingAppManifest.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus.Tests\\obj\\Debug\\net10.0\\AppSettingsSchema.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus.Tests\\obj\\Debug\\net10.0\\CombinedComponentSchema.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus.Tests\\obj\\Debug\\net10.0\\MessageBus.AzureServiceBus.Tests.sourcelink.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus.Tests\\obj\\Debug\\net10.0\\MvcTestingAppManifest.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus.Tests\\IntegrationTests\\AzureServiceBusClientTests.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus.Tests\\UnitTests\\AzureServiceBusClientTests.cs"
+    },
+    {
+      "key": "1C320CEC-A867-D94C-013F-1A815EC1EFDA.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\10"
+    },
+    {
+      "key": "1C320CEC-A867-D94C-013F-1A815EC1EFDA.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\10\\Issues.json"
+    },
+    {
+      "key": "1C320CEC-A867-D94C-013F-1A815EC1EFDA.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\10\\Telemetry.json"
+    },
+    {
+      "key": "5EAF367F-0200-B4E4-ED15-476EBD2D6F48.sonar.projectKey",
+      "value": "OnlineShop:5EAF367F-0200-B4E4-ED15-476EBD2D6F48"
+    },
+    {
+      "key": "5EAF367F-0200-B4E4-ED15-476EBD2D6F48.sonar.projectName",
+      "value": "CartService.Web"
+    },
+    {
+      "key": "5EAF367F-0200-B4E4-ED15-476EBD2D6F48.sonar.projectBaseDir",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web"
+    },
+    {
+      "key": "5EAF367F-0200-B4E4-ED15-476EBD2D6F48.sonar.working.directory",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\.sonar\\mod3"
+    },
+    {
+      "key": "5EAF367F-0200-B4E4-ED15-476EBD2D6F48.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "5EAF367F-0200-B4E4-ED15-476EBD2D6F48.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "5EAF367F-0200-B4E4-ED15-476EBD2D6F48.sonar.sources",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\appsettings.Development.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\appsettings.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\CartService.Web.csproj.nuget.dgspec.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\project.assets.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\Properties\\launchSettings.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\bin\\Debug\\net10.0\\appsettings.Development.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\bin\\Debug\\net10.0\\appsettings.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\bin\\Debug\\net10.0\\CartService.Web.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\bin\\Debug\\net10.0\\CartService.Web.runtimeconfig.dev.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\bin\\Debug\\net10.0\\CartService.Web.runtimeconfig.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\bin\\Debug\\net10.0\\CartService.Web.staticwebassets.endpoints.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\bin\\Debug\\net10.0\\CartService.Web.staticwebassets.runtime.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\Debug\\net10.0\\ApiEndpoints.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\Debug\\net10.0\\AppSettingsSchema.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\Debug\\net10.0\\CartService.Web.sourcelink.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\Debug\\net10.0\\CombinedComponentSchema.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\Debug\\net10.0\\rbcswa.dswa.cache.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\Debug\\net10.0\\rjsmcshtml.dswa.cache.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\Debug\\net10.0\\rjsmrazor.dswa.cache.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\Debug\\net10.0\\rpswa.dswa.cache.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\Debug\\net10.0\\staticwebassets.build.endpoints.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\Debug\\net10.0\\staticwebassets.build.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\Debug\\net10.0\\staticwebassets.development.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\Debug\\net10.0\\EndpointInfo\\CartService.Web.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\Debug\\net10.0\\EndpointInfo\\CartService.Web_v2.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\Debug\\net10.0\\HotReload\\browser-tools-key.private.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\Debug\\net10.0\\HotReload\\browser-tools-key.public.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\Debug\\net10.0\\HotReload\\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\Debug\\net10.0\\HotReload\\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\Debug\\net10.0\\HotReload\\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\Debug\\net10.0\\jsmodules\\jsmodules.build.manifest.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\Controllers\\CartControllerV1.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\Controllers\\CartControllerV2.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\Dtos\\CartDto.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\Dtos\\CartItemDto.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\Dtos\\CartMappingExtensions.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\Middleware\\AccessTokenLoggingMiddleware.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\Program.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\ProgramExtensions.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\Debug\\net10.0\\CartService.Web.GlobalUsings.g.cs,\"C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\Debug\\net10.0\\.NETCoreApp,Version=v10.0.AssemblyAttributes.cs\",C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\Debug\\net10.0\\CartService.Web.AssemblyInfo.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\obj\\Debug\\net10.0\\CartService.Web.MvcApplicationPartsAssemblyInfo.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Web\\cart-service.db"
+    },
+    {
+      "key": "5EAF367F-0200-B4E4-ED15-476EBD2D6F48.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\11"
+    },
+    {
+      "key": "5EAF367F-0200-B4E4-ED15-476EBD2D6F48.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\11\\Issues.json"
+    },
+    {
+      "key": "5EAF367F-0200-B4E4-ED15-476EBD2D6F48.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\11\\Telemetry.json"
+    },
+    {
+      "key": "25DCA6C0-15D3-082F-B557-442C687FC340.sonar.projectKey",
+      "value": "OnlineShop:25DCA6C0-15D3-082F-B557-442C687FC340"
+    },
+    {
+      "key": "25DCA6C0-15D3-082F-B557-442C687FC340.sonar.projectName",
+      "value": "CatalogService.Web"
+    },
+    {
+      "key": "25DCA6C0-15D3-082F-B557-442C687FC340.sonar.projectBaseDir",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web"
+    },
+    {
+      "key": "25DCA6C0-15D3-082F-B557-442C687FC340.sonar.working.directory",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\.sonar\\mod4"
+    },
+    {
+      "key": "25DCA6C0-15D3-082F-B557-442C687FC340.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "25DCA6C0-15D3-082F-B557-442C687FC340.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "25DCA6C0-15D3-082F-B557-442C687FC340.sonar.sources",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\appsettings.Development.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\appsettings.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\CatalogService.Web.csproj.nuget.dgspec.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\project.assets.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\Properties\\launchSettings.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\bin\\Debug\\net10.0\\appsettings.Development.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\bin\\Debug\\net10.0\\appsettings.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\bin\\Debug\\net10.0\\CatalogService.Web.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\bin\\Debug\\net10.0\\CatalogService.Web.runtimeconfig.dev.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\bin\\Debug\\net10.0\\CatalogService.Web.runtimeconfig.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\bin\\Debug\\net10.0\\CatalogService.Web.staticwebassets.endpoints.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\bin\\Debug\\net10.0\\CatalogService.Web.staticwebassets.runtime.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\Debug\\net10.0\\ApiEndpoints.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\Debug\\net10.0\\AppSettingsSchema.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\Debug\\net10.0\\CatalogService.Web.sourcelink.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\Debug\\net10.0\\CombinedComponentSchema.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\Debug\\net10.0\\rbcswa.dswa.cache.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\Debug\\net10.0\\rjsmcshtml.dswa.cache.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\Debug\\net10.0\\rjsmrazor.dswa.cache.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\Debug\\net10.0\\rpswa.dswa.cache.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\Debug\\net10.0\\staticwebassets.build.endpoints.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\Debug\\net10.0\\staticwebassets.build.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\Debug\\net10.0\\staticwebassets.development.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\Debug\\net10.0\\EndpointInfo\\CatalogService.Web.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\Debug\\net10.0\\EndpointInfo\\CatalogService.Web_v2.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\Debug\\net10.0\\HotReload\\browser-tools-key.private.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\Debug\\net10.0\\HotReload\\browser-tools-key.public.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\Debug\\net10.0\\HotReload\\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\Debug\\net10.0\\HotReload\\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\Debug\\net10.0\\HotReload\\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\Debug\\net10.0\\jsmodules\\jsmodules.build.manifest.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\Authorization\\Policies.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\Authorization\\Roles.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\Controllers\\CategoryController.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\Controllers\\ProductController.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\Dtos\\CategoryDto.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\Dtos\\CategoryMappingExtensions.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\Dtos\\CategoryRequest.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\Dtos\\LinkDto.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\Dtos\\PagedResultDto.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\Dtos\\ProductDto.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\Dtos\\ProductMappingExtensions.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\Dtos\\ProductRequest.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\Middleware\\AccessTokenLoggingMiddleware.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\Program.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\ProgramExtensions.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\Debug\\net10.0\\CatalogService.Web.GlobalUsings.g.cs,\"C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\Debug\\net10.0\\.NETCoreApp,Version=v10.0.AssemblyAttributes.cs\",C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\Debug\\net10.0\\CatalogService.Web.AssemblyInfo.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Web\\obj\\Debug\\net10.0\\CatalogService.Web.MvcApplicationPartsAssemblyInfo.cs"
+    },
+    {
+      "key": "25DCA6C0-15D3-082F-B557-442C687FC340.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\12"
+    },
+    {
+      "key": "25DCA6C0-15D3-082F-B557-442C687FC340.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\12\\Issues.json"
+    },
+    {
+      "key": "25DCA6C0-15D3-082F-B557-442C687FC340.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\12\\Telemetry.json"
+    },
+    {
+      "key": "93C244AF-A2A5-C7ED-FE54-DFCA93BC4D6F.sonar.projectKey",
+      "value": "OnlineShop:93C244AF-A2A5-C7ED-FE54-DFCA93BC4D6F"
+    },
+    {
+      "key": "93C244AF-A2A5-C7ED-FE54-DFCA93BC4D6F.sonar.projectName",
+      "value": "CartService.Tests"
+    },
+    {
+      "key": "93C244AF-A2A5-C7ED-FE54-DFCA93BC4D6F.sonar.projectBaseDir",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests"
+    },
+    {
+      "key": "93C244AF-A2A5-C7ED-FE54-DFCA93BC4D6F.sonar.working.directory",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\.sonar\\mod5"
+    },
+    {
+      "key": "93C244AF-A2A5-C7ED-FE54-DFCA93BC4D6F.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "93C244AF-A2A5-C7ED-FE54-DFCA93BC4D6F.sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "93C244AF-A2A5-C7ED-FE54-DFCA93BC4D6F.sonar.tests",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\obj\\CartService.Tests.csproj.nuget.dgspec.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\obj\\project.assets.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\bin\\Debug\\net10.0\\appsettings.Development.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\bin\\Debug\\net10.0\\appsettings.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\bin\\Debug\\net10.0\\CartService.BLL.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\bin\\Debug\\net10.0\\CartService.DAL.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\bin\\Debug\\net10.0\\CartService.Infrastructure.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\bin\\Debug\\net10.0\\CartService.Tests.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\bin\\Debug\\net10.0\\CartService.Tests.runtimeconfig.dev.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\bin\\Debug\\net10.0\\CartService.Tests.runtimeconfig.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\bin\\Debug\\net10.0\\CartService.Web.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\bin\\Debug\\net10.0\\CartService.Web.runtimeconfig.dev.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\bin\\Debug\\net10.0\\CartService.Web.runtimeconfig.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\bin\\Debug\\net10.0\\CartService.Web.staticwebassets.endpoints.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\bin\\Debug\\net10.0\\CartService.Web.staticwebassets.runtime.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\bin\\Debug\\net10.0\\MessageBus.AzureServiceBus.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\bin\\Debug\\net10.0\\MessageBus.Core.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\bin\\Debug\\net10.0\\MvcTestingAppManifest.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\obj\\Debug\\net10.0\\AppSettingsSchema.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\obj\\Debug\\net10.0\\CartService.Tests.sourcelink.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\obj\\Debug\\net10.0\\CombinedComponentSchema.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\obj\\Debug\\net10.0\\MvcTestingAppManifest.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\IntegrationTests\\AuthorizationTests.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\IntegrationTests\\CartEndpointsTests.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\IntegrationTests\\TestAuthHandler.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\IntegrationTests\\TestWebApplicationFactory.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\UnitTests\\CartManagerTests.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\UnitTests\\ProductUpdateListenerTests.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Tests\\CartService.Tests.csproj.Backup.tmp"
+    },
+    {
+      "key": "93C244AF-A2A5-C7ED-FE54-DFCA93BC4D6F.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\13"
+    },
+    {
+      "key": "93C244AF-A2A5-C7ED-FE54-DFCA93BC4D6F.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\13\\Issues.json"
+    },
+    {
+      "key": "93C244AF-A2A5-C7ED-FE54-DFCA93BC4D6F.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\13\\Telemetry.json"
+    },
+    {
+      "key": "AC6748A4-F886-5E9C-DB43-1D7B29EB90D8.sonar.projectKey",
+      "value": "OnlineShop:AC6748A4-F886-5E9C-DB43-1D7B29EB90D8"
+    },
+    {
+      "key": "AC6748A4-F886-5E9C-DB43-1D7B29EB90D8.sonar.projectName",
+      "value": "CatalogService.Tests"
+    },
+    {
+      "key": "AC6748A4-F886-5E9C-DB43-1D7B29EB90D8.sonar.projectBaseDir",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests"
+    },
+    {
+      "key": "AC6748A4-F886-5E9C-DB43-1D7B29EB90D8.sonar.working.directory",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\.sonar\\mod6"
+    },
+    {
+      "key": "AC6748A4-F886-5E9C-DB43-1D7B29EB90D8.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "AC6748A4-F886-5E9C-DB43-1D7B29EB90D8.sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "AC6748A4-F886-5E9C-DB43-1D7B29EB90D8.sonar.tests",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\obj\\CatalogService.Tests.csproj.nuget.dgspec.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\obj\\project.assets.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\bin\\Debug\\net10.0\\appsettings.Development.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\bin\\Debug\\net10.0\\appsettings.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\bin\\Debug\\net10.0\\CatalogService.BLL.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\bin\\Debug\\net10.0\\CatalogService.DAL.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\bin\\Debug\\net10.0\\CatalogService.Infrastructure.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\bin\\Debug\\net10.0\\CatalogService.Tests.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\bin\\Debug\\net10.0\\CatalogService.Tests.runtimeconfig.dev.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\bin\\Debug\\net10.0\\CatalogService.Tests.runtimeconfig.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\bin\\Debug\\net10.0\\CatalogService.Web.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\bin\\Debug\\net10.0\\CatalogService.Web.runtimeconfig.dev.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\bin\\Debug\\net10.0\\CatalogService.Web.runtimeconfig.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\bin\\Debug\\net10.0\\CatalogService.Web.staticwebassets.endpoints.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\bin\\Debug\\net10.0\\CatalogService.Web.staticwebassets.runtime.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\bin\\Debug\\net10.0\\MessageBus.AzureServiceBus.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\bin\\Debug\\net10.0\\MessageBus.Core.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\bin\\Debug\\net10.0\\MvcTestingAppManifest.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\obj\\Debug\\net10.0\\AppSettingsSchema.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\obj\\Debug\\net10.0\\CatalogService.Tests.sourcelink.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\obj\\Debug\\net10.0\\CombinedComponentSchema.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\obj\\Debug\\net10.0\\MvcTestingAppManifest.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\IntegrationTests\\AuthorizationTests.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\IntegrationTests\\CategoryEndpointsTests.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\IntegrationTests\\JwtRoleMappingTests.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\IntegrationTests\\ProductEndpointsTests.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\IntegrationTests\\TestAuthHandler.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\IntegrationTests\\TestDatabaseSeeder.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\IntegrationTests\\TestWebApplicationFactory.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\UnitTests\\CategoryServiceTests.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Tests\\UnitTests\\ProductServiceTests.cs"
+    },
+    {
+      "key": "AC6748A4-F886-5E9C-DB43-1D7B29EB90D8.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\14"
+    },
+    {
+      "key": "AC6748A4-F886-5E9C-DB43-1D7B29EB90D8.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\14\\Issues.json"
+    },
+    {
+      "key": "AC6748A4-F886-5E9C-DB43-1D7B29EB90D8.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\14\\Telemetry.json"
+    },
+    {
+      "key": "CB1957DD-DCB4-8F4D-3F25-973F4081F061.sonar.projectKey",
+      "value": "OnlineShop:CB1957DD-DCB4-8F4D-3F25-973F4081F061"
+    },
+    {
+      "key": "CB1957DD-DCB4-8F4D-3F25-973F4081F061.sonar.projectName",
+      "value": "CartService.DAL"
+    },
+    {
+      "key": "CB1957DD-DCB4-8F4D-3F25-973F4081F061.sonar.projectBaseDir",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.DAL"
+    },
+    {
+      "key": "CB1957DD-DCB4-8F4D-3F25-973F4081F061.sonar.working.directory",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\.sonar\\mod7"
+    },
+    {
+      "key": "CB1957DD-DCB4-8F4D-3F25-973F4081F061.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "CB1957DD-DCB4-8F4D-3F25-973F4081F061.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "CB1957DD-DCB4-8F4D-3F25-973F4081F061.sonar.sources",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.DAL\\obj\\CartService.DAL.csproj.nuget.dgspec.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.DAL\\obj\\project.assets.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.DAL\\bin\\Debug\\net10.0\\CartService.DAL.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.DAL\\obj\\Debug\\net10.0\\CartService.DAL.sourcelink.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.DAL\\ICartRepository.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.DAL\\Models\\Cart.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.DAL\\Models\\CartItem.cs"
+    },
+    {
+      "key": "CB1957DD-DCB4-8F4D-3F25-973F4081F061.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\2"
+    },
+    {
+      "key": "CB1957DD-DCB4-8F4D-3F25-973F4081F061.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\2\\Issues.json"
+    },
+    {
+      "key": "CB1957DD-DCB4-8F4D-3F25-973F4081F061.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\2\\Telemetry.json"
+    },
+    {
+      "key": "3F887699-7205-FD4F-8689-57DDD4C2C56E.sonar.projectKey",
+      "value": "OnlineShop:3F887699-7205-FD4F-8689-57DDD4C2C56E"
+    },
+    {
+      "key": "3F887699-7205-FD4F-8689-57DDD4C2C56E.sonar.projectName",
+      "value": "IdentityServer.Web"
+    },
+    {
+      "key": "3F887699-7205-FD4F-8689-57DDD4C2C56E.sonar.projectBaseDir",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web"
+    },
+    {
+      "key": "3F887699-7205-FD4F-8689-57DDD4C2C56E.sonar.working.directory",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\.sonar\\mod8"
+    },
+    {
+      "key": "3F887699-7205-FD4F-8689-57DDD4C2C56E.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "3F887699-7205-FD4F-8689-57DDD4C2C56E.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "3F887699-7205-FD4F-8689-57DDD4C2C56E.sonar.sources",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\appsettings.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\keys\\is-signing-key-302C79B4574745E5AC19EBB97442E630.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\obj\\IdentityServer.Web.csproj.nuget.dgspec.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\obj\\project.assets.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\Properties\\launchSettings.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\bin\\Debug\\net10.0\\appsettings.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\bin\\Debug\\net10.0\\IdentityServer.Web.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\bin\\Debug\\net10.0\\IdentityServer.Web.runtimeconfig.dev.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\bin\\Debug\\net10.0\\IdentityServer.Web.runtimeconfig.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\bin\\Debug\\net10.0\\IdentityServer.Web.staticwebassets.endpoints.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\bin\\Debug\\net10.0\\IdentityServer.Web.staticwebassets.runtime.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\obj\\Debug\\net10.0\\ApiEndpoints.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\obj\\Debug\\net10.0\\IdentityServer.Web.sourcelink.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\obj\\Debug\\net10.0\\rbcswa.dswa.cache.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\obj\\Debug\\net10.0\\rjsmcshtml.dswa.cache.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\obj\\Debug\\net10.0\\rjsmrazor.dswa.cache.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\obj\\Debug\\net10.0\\rpswa.dswa.cache.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\obj\\Debug\\net10.0\\staticwebassets.build.endpoints.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\obj\\Debug\\net10.0\\staticwebassets.build.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\obj\\Debug\\net10.0\\staticwebassets.development.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\bin\\Debug\\net10.0\\keys\\is-signing-key-302C79B4574745E5AC19EBB97442E630.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\obj\\Debug\\net10.0\\EndpointInfo\\IdentityServer.Web.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\obj\\Debug\\net10.0\\HotReload\\browser-tools-key.private.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\obj\\Debug\\net10.0\\HotReload\\browser-tools-key.public.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\obj\\Debug\\net10.0\\HotReload\\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\obj\\Debug\\net10.0\\HotReload\\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\obj\\Debug\\net10.0\\HotReload\\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\obj\\Debug\\net10.0\\jsmodules\\jsmodules.build.manifest.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\Config.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\Program.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\Roles.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\TestUsers.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\obj\\Debug\\net10.0\\IdentityServer.Web.GlobalUsings.g.cs,\"C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\obj\\Debug\\net10.0\\.NETCoreApp,Version=v10.0.AssemblyAttributes.cs\",C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\obj\\Debug\\net10.0\\IdentityServer.Web.AssemblyInfo.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\IdentityServer\\IdentityServer.Web\\obj\\Debug\\net10.0\\IdentityServer.Web.MvcApplicationPartsAssemblyInfo.cs"
+    },
+    {
+      "key": "3F887699-7205-FD4F-8689-57DDD4C2C56E.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\3"
+    },
+    {
+      "key": "3F887699-7205-FD4F-8689-57DDD4C2C56E.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\3\\Issues.json"
+    },
+    {
+      "key": "3F887699-7205-FD4F-8689-57DDD4C2C56E.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\3\\Telemetry.json"
+    },
+    {
+      "key": "B1040991-CD10-BDF8-9D5C-CAC0E0822183.sonar.projectKey",
+      "value": "OnlineShop:B1040991-CD10-BDF8-9D5C-CAC0E0822183"
+    },
+    {
+      "key": "B1040991-CD10-BDF8-9D5C-CAC0E0822183.sonar.projectName",
+      "value": "MessageBus.AzureServiceBus"
+    },
+    {
+      "key": "B1040991-CD10-BDF8-9D5C-CAC0E0822183.sonar.projectBaseDir",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus"
+    },
+    {
+      "key": "B1040991-CD10-BDF8-9D5C-CAC0E0822183.sonar.working.directory",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\.sonar\\mod9"
+    },
+    {
+      "key": "B1040991-CD10-BDF8-9D5C-CAC0E0822183.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "B1040991-CD10-BDF8-9D5C-CAC0E0822183.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "B1040991-CD10-BDF8-9D5C-CAC0E0822183.sonar.sources",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus\\obj\\MessageBus.AzureServiceBus.csproj.nuget.dgspec.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus\\obj\\project.assets.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus\\bin\\Debug\\net10.0\\MessageBus.AzureServiceBus.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus\\obj\\Debug\\net10.0\\AppSettingsSchema.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus\\obj\\Debug\\net10.0\\CombinedComponentSchema.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus\\obj\\Debug\\net10.0\\MessageBus.AzureServiceBus.sourcelink.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus\\AzureServiceBusClient.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus\\AzureServiceBusClientConfiguration.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus\\AzureServiceBusReceiver.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.AzureServiceBus\\AzureServiceBusSender.cs"
+    },
+    {
+      "key": "B1040991-CD10-BDF8-9D5C-CAC0E0822183.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\4"
+    },
+    {
+      "key": "B1040991-CD10-BDF8-9D5C-CAC0E0822183.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\4\\Issues.json"
+    },
+    {
+      "key": "B1040991-CD10-BDF8-9D5C-CAC0E0822183.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\4\\Telemetry.json"
+    },
+    {
+      "key": "C32A4B3D-4193-D774-EDED-4CAEBC8A68EA.sonar.projectKey",
+      "value": "OnlineShop:C32A4B3D-4193-D774-EDED-4CAEBC8A68EA"
+    },
+    {
+      "key": "C32A4B3D-4193-D774-EDED-4CAEBC8A68EA.sonar.projectName",
+      "value": "CartService.Infrastructure"
+    },
+    {
+      "key": "C32A4B3D-4193-D774-EDED-4CAEBC8A68EA.sonar.projectBaseDir",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Infrastructure"
+    },
+    {
+      "key": "C32A4B3D-4193-D774-EDED-4CAEBC8A68EA.sonar.working.directory",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\.sonar\\mod10"
+    },
+    {
+      "key": "C32A4B3D-4193-D774-EDED-4CAEBC8A68EA.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "C32A4B3D-4193-D774-EDED-4CAEBC8A68EA.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "C32A4B3D-4193-D774-EDED-4CAEBC8A68EA.sonar.sources",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Infrastructure\\obj\\CartService.Infrastructure.csproj.nuget.dgspec.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Infrastructure\\obj\\project.assets.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Infrastructure\\bin\\Debug\\net10.0\\CartService.Infrastructure.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Infrastructure\\obj\\Debug\\net10.0\\CartService.Infrastructure.sourcelink.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.Infrastructure\\LiteDbCartRepository.cs"
+    },
+    {
+      "key": "C32A4B3D-4193-D774-EDED-4CAEBC8A68EA.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\5"
+    },
+    {
+      "key": "C32A4B3D-4193-D774-EDED-4CAEBC8A68EA.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\5\\Issues.json"
+    },
+    {
+      "key": "C32A4B3D-4193-D774-EDED-4CAEBC8A68EA.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\5\\Telemetry.json"
+    },
+    {
+      "key": "DFF5033A-C510-1BCA-71DB-21EC5349D26C.sonar.projectKey",
+      "value": "OnlineShop:DFF5033A-C510-1BCA-71DB-21EC5349D26C"
+    },
+    {
+      "key": "DFF5033A-C510-1BCA-71DB-21EC5349D26C.sonar.projectName",
+      "value": "CartService.BLL"
+    },
+    {
+      "key": "DFF5033A-C510-1BCA-71DB-21EC5349D26C.sonar.projectBaseDir",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.BLL"
+    },
+    {
+      "key": "DFF5033A-C510-1BCA-71DB-21EC5349D26C.sonar.working.directory",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\.sonar\\mod11"
+    },
+    {
+      "key": "DFF5033A-C510-1BCA-71DB-21EC5349D26C.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "DFF5033A-C510-1BCA-71DB-21EC5349D26C.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "DFF5033A-C510-1BCA-71DB-21EC5349D26C.sonar.sources",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.BLL\\obj\\CartService.BLL.csproj.nuget.dgspec.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.BLL\\obj\\project.assets.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.BLL\\bin\\Debug\\net10.0\\CartService.BLL.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.BLL\\obj\\Debug\\net10.0\\CartService.BLL.sourcelink.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.BLL\\CartManager.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CartService\\CartService.BLL\\ProductUpdateListener.cs"
+    },
+    {
+      "key": "DFF5033A-C510-1BCA-71DB-21EC5349D26C.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\6"
+    },
+    {
+      "key": "DFF5033A-C510-1BCA-71DB-21EC5349D26C.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\6\\Issues.json"
+    },
+    {
+      "key": "DFF5033A-C510-1BCA-71DB-21EC5349D26C.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\6\\Telemetry.json"
+    },
+    {
+      "key": "6F14EBDE-8913-ADC8-FCC6-EE04146944C3.sonar.projectKey",
+      "value": "OnlineShop:6F14EBDE-8913-ADC8-FCC6-EE04146944C3"
+    },
+    {
+      "key": "6F14EBDE-8913-ADC8-FCC6-EE04146944C3.sonar.projectName",
+      "value": "CatalogService.BLL"
+    },
+    {
+      "key": "6F14EBDE-8913-ADC8-FCC6-EE04146944C3.sonar.projectBaseDir",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.BLL"
+    },
+    {
+      "key": "6F14EBDE-8913-ADC8-FCC6-EE04146944C3.sonar.working.directory",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\.sonar\\mod12"
+    },
+    {
+      "key": "6F14EBDE-8913-ADC8-FCC6-EE04146944C3.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "6F14EBDE-8913-ADC8-FCC6-EE04146944C3.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "6F14EBDE-8913-ADC8-FCC6-EE04146944C3.sonar.sources",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.BLL\\obj\\CatalogService.BLL.csproj.nuget.dgspec.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.BLL\\obj\\project.assets.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.BLL\\bin\\Debug\\net10.0\\CatalogService.BLL.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.BLL\\obj\\Debug\\net10.0\\CatalogService.BLL.sourcelink.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.BLL\\Exceptions\\NotFoundException.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.BLL\\Services\\CategoryService.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.BLL\\Services\\ProductService.cs"
+    },
+    {
+      "key": "6F14EBDE-8913-ADC8-FCC6-EE04146944C3.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\7"
+    },
+    {
+      "key": "6F14EBDE-8913-ADC8-FCC6-EE04146944C3.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\7\\Issues.json"
+    },
+    {
+      "key": "6F14EBDE-8913-ADC8-FCC6-EE04146944C3.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\7\\Telemetry.json"
+    },
+    {
+      "key": "2D4D4F78-DE13-4E4F-A89D-1B50A817DF56.sonar.projectKey",
+      "value": "OnlineShop:2D4D4F78-DE13-4E4F-A89D-1B50A817DF56"
+    },
+    {
+      "key": "2D4D4F78-DE13-4E4F-A89D-1B50A817DF56.sonar.projectName",
+      "value": "CatalogService.Infrastructure"
+    },
+    {
+      "key": "2D4D4F78-DE13-4E4F-A89D-1B50A817DF56.sonar.projectBaseDir",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Infrastructure"
+    },
+    {
+      "key": "2D4D4F78-DE13-4E4F-A89D-1B50A817DF56.sonar.working.directory",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\.sonar\\mod13"
+    },
+    {
+      "key": "2D4D4F78-DE13-4E4F-A89D-1B50A817DF56.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "2D4D4F78-DE13-4E4F-A89D-1B50A817DF56.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "2D4D4F78-DE13-4E4F-A89D-1B50A817DF56.sonar.sources",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Infrastructure\\obj\\CatalogService.Infrastructure.csproj.nuget.dgspec.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Infrastructure\\obj\\project.assets.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Infrastructure\\bin\\Debug\\net10.0\\CatalogService.Infrastructure.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Infrastructure\\bin\\Debug\\net10.0\\CatalogService.Infrastructure.runtimeconfig.dev.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Infrastructure\\bin\\Debug\\net10.0\\CatalogService.Infrastructure.runtimeconfig.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Infrastructure\\obj\\Debug\\net10.0\\CatalogService.Infrastructure.sourcelink.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Infrastructure\\EfCore\\CatalogDbContext.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Infrastructure\\EfCore\\EfRepository.cs,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\CatalogService\\CatalogService.Infrastructure\\EfCore\\ServiceCollectionExtensions.cs"
+    },
+    {
+      "key": "2D4D4F78-DE13-4E4F-A89D-1B50A817DF56.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\8"
+    },
+    {
+      "key": "2D4D4F78-DE13-4E4F-A89D-1B50A817DF56.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\8\\Issues.json"
+    },
+    {
+      "key": "2D4D4F78-DE13-4E4F-A89D-1B50A817DF56.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\8\\Telemetry.json"
+    },
+    {
+      "key": "63846284-E699-4A05-9401-E133ABF31654.sonar.projectKey",
+      "value": "OnlineShop:63846284-E699-4A05-9401-E133ABF31654"
+    },
+    {
+      "key": "63846284-E699-4A05-9401-E133ABF31654.sonar.projectName",
+      "value": "MessageBus.Tests"
+    },
+    {
+      "key": "63846284-E699-4A05-9401-E133ABF31654.sonar.projectBaseDir",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.Tests"
+    },
+    {
+      "key": "63846284-E699-4A05-9401-E133ABF31654.sonar.working.directory",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\.sonar\\mod14"
+    },
+    {
+      "key": "63846284-E699-4A05-9401-E133ABF31654.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "63846284-E699-4A05-9401-E133ABF31654.sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "63846284-E699-4A05-9401-E133ABF31654.sonar.tests",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.Tests\\obj\\MessageBus.Tests.csproj.nuget.dgspec.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.Tests\\obj\\project.assets.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.Tests\\bin\\Debug\\net10.0\\MessageBus.Core.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.Tests\\bin\\Debug\\net10.0\\MessageBus.Tests.deps.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.Tests\\bin\\Debug\\net10.0\\MessageBus.Tests.runtimeconfig.dev.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.Tests\\bin\\Debug\\net10.0\\MessageBus.Tests.runtimeconfig.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.Tests\\bin\\Debug\\net10.0\\MvcTestingAppManifest.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.Tests\\obj\\Debug\\net10.0\\MessageBus.Tests.sourcelink.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.Tests\\obj\\Debug\\net10.0\\MvcTestingAppManifest.json,C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\MessageBus\\MessageBus.Tests\\MessageBusInteractionTests.cs"
+    },
+    {
+      "key": "63846284-E699-4A05-9401-E133ABF31654.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\9"
+    },
+    {
+      "key": "63846284-E699-4A05-9401-E133ABF31654.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\9\\Issues.json"
+    },
+    {
+      "key": "63846284-E699-4A05-9401-E133ABF31654.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\06-code-quality\\task\\.sonarqube\\out\\9\\Telemetry.json"
+    },
+    {
+      "key": "sonar.token",
+      "value": "***"
+    },
+    {
+      "key": "sonar.host.url",
+      "value": "http://localhost:9000"
+    }
+  ]
+}

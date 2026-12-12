@@ -1,0 +1,10 @@
+ú
+êC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\MessageBus\MessageBus.Core\obj\Debug\net10.0\MessageBus.Core.AssemblyInfo.csutf-8¨
+†C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\MessageBus\MessageBus.Core\obj\Debug\net10.0\.NETCoreApp,Version=v10.0.AssemblyAttributes.csutf-8û
+íC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\MessageBus\MessageBus.Core\obj\Debug\net10.0\MessageBus.Core.GlobalUsings.g.csutf-8Å
+xC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\MessageBus\MessageBus.Core\Messages\ProductUpdate.csutf-8Ç
+yC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\MessageBus\MessageBus.Core\Messages\MessagePayload.csutf-8{
+rC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\MessageBus\MessageBus.Core\Messages\Message.csutf-8|
+sC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\MessageBus\MessageBus.Core\IMessageBusSender.csutf-8~
+uC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\MessageBus\MessageBus.Core\IMessageBusReceiver.csutf-8|
+sC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\MessageBus\MessageBus.Core\IMessageBusClient.csutf-8

@@ -1,0 +1,1 @@
+ŒRC:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.BLL\CatalogService.BLL.csprojòCSharp14

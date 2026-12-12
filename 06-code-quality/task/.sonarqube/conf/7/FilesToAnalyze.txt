@@ -1,0 +1,3 @@
+﻿C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.BLL\Exceptions\NotFoundException.cs
+C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.BLL\Services\CategoryService.cs
+C:\Users\VadymKorzh\Documents\source\mentoring\06-code-quality\task\CatalogService\CatalogService.BLL\Services\ProductService.cs
