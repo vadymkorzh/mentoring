@@ -15,6 +15,7 @@ public static class ProgramExtensions
         {
             string? @namespace = azureServiceBusConfig.GetValue<string>("Namespace");
             string? productUpdateQueue = azureServiceBusConfig.GetValue<string>("ProductUpdateQueue");
+            string? connString = azureServiceBusConfig.GetValue<string?>("ConnectionString", null);
 
             if (@namespace != null && productUpdateQueue != null)
             {
@@ -22,7 +23,8 @@ public static class ProgramExtensions
                 {
                     FullyQualifiedNamespace = @namespace,
                     ProductUpdateQueue = productUpdateQueue,
-                    Credential = new AzureCliCredential()
+                    Credential = new AzureCliCredential(),
+                    ConnectionString = connString
                 };
                 services.AddSingleton<IMessageBusClient, AzureServiceBusClient>(services =>
                     new AzureServiceBusClient(clientConfig, services.GetRequiredService<ILoggerFactory>()));

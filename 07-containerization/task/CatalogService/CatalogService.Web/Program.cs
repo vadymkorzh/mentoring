@@ -47,6 +47,12 @@ builder.Services
 
 var app = builder.Build();
 
+using (var scope = app.Services.CreateScope())
+{
+    var context = scope.ServiceProvider.GetService<CatalogDbContext>();
+    context?.Database.EnsureCreated();
+}
+
 app.UseHttpsRedirection();
 app.UseAuthentication();
 app.UseMiddleware<AccessTokenLoggingMiddleware>();

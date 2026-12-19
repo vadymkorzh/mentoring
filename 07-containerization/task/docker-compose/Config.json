@@ -1,0 +1,21 @@
+{
+  "UserConfig": {
+    "Namespaces": [
+      {
+        "Name": "sbemulatorns",
+        "Queues": [
+          {
+            "Name": "product-update-queue",
+            "Properties": {
+              "MaxSizeInMegabytes": 1024,
+              "DefaultMessageTimeToLive": "PT1H"
+            }
+          }
+        ]
+      }
+    ],
+    "Logging": {
+      "Type": "Console"
+    }
+  }
+}
