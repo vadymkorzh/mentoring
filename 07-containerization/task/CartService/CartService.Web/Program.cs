@@ -14,8 +14,8 @@ builder.Services.AddControllers();
 builder.Services.AddApiVersioning(options =>
 {
     options.DefaultApiVersion = new ApiVersion(1, 0);
+    options.AssumeDefaultVersionWhenUnspecified = true;
     options.ReportApiVersions = true;
-    options.ApiVersionReader = new UrlSegmentApiVersionReader();
 })
 .AddMvc()
 .AddApiExplorer(options =>
@@ -39,7 +39,8 @@ builder.Services
         options.Authority = builder.Configuration["IdentityServer:Authority"];
         options.RequireHttpsMetadata = !builder.Environment.IsDevelopment();
         options.MapInboundClaims = false;
-        options.TokenValidationParameters.ValidateAudience = false;
+        options.TokenValidationParameters.ValidateAudience = true;
+        options.TokenValidationParameters.ValidAudience = builder.Configuration["IdentityServer:ApiResourceName"];
         options.TokenValidationParameters.RoleClaimType = "role";
     });
 
@@ -62,9 +63,11 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
-app.UseMiddleware<AccessTokenLoggingMiddleware>();
 app.UseAuthentication();
+app.UseMiddleware<AccessTokenLoggingMiddleware>();
 app.UseAuthorization();
 app.MapControllers();
 
-await app.RunAsync();
+app.Run();
+
+public partial class Program;

@@ -7,17 +7,24 @@ using Microsoft.Extensions.Logging;
 
 namespace CartService.BLL;
 
-public class ProductUpdateListener(
-    ILogger<ProductUpdateListener> logger,
-    IMessageBusClient messageBusClient,
-    IServiceProvider serviceProvider) : BackgroundService
+public class ProductUpdateListener : BackgroundService
 {
     private const int MaxRetryCount = 5;
     private static readonly TimeSpan BaseRetryDelay = TimeSpan.FromSeconds(5);
 
-    private readonly ILogger<ProductUpdateListener> _logger = logger;
-    private readonly IMessageBusReceiver _receiver = messageBusClient.CreateReceiver();
-    private readonly IServiceProvider _serviceProvider = serviceProvider;
+    private readonly ILogger<ProductUpdateListener> _logger;
+    private readonly IMessageBusReceiver _receiver;
+    private readonly IServiceProvider _serviceProvider;
+
+    public ProductUpdateListener(
+        ILogger<ProductUpdateListener> logger,
+        IMessageBusClient messageBusClient,
+        IServiceProvider serviceProvider)
+    {
+        _logger = logger;
+        _receiver = messageBusClient.CreateReceiver();
+        _serviceProvider = serviceProvider;
+    }
 
     protected override async Task ExecuteAsync(CancellationToken stoppingToken)
     {
@@ -48,7 +55,7 @@ public class ProductUpdateListener(
                         _logger.LogError(ex,
                             "Error processing catalog update message {MessageId} after {RetryCount} retries, dead-lettering it",
                             message.MessageId, message.RetryCount);
-                        await _receiver.DeadLetterMessageAsync(message, ex.Message, stoppingToken);
+                        await _receiver.DeadLetterMessageAsync(message, ex.Message);
                     }
                     else
                     {
@@ -56,7 +63,7 @@ public class ProductUpdateListener(
                         _logger.LogError(ex,
                             "Error processing catalog update message {MessageId}, retrying in {Delay} (attempt {RetryCount} of {MaxRetryCount})",
                             message.MessageId, delay, message.RetryCount + 1, MaxRetryCount);
-                        await _receiver.ScheduleRetryAsync(message, delay, stoppingToken);
+                        await _receiver.ScheduleRetryAsync(message, delay);
                     }
                 }
             }
