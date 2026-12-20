@@ -1,4 +1,4 @@
-name: azure-servicebus-emulator
+name: online-shop
 
 services:
   sqledge:
@@ -25,6 +25,66 @@ services:
       ACCEPT_EULA: "Y"
     depends_on:
       - sqledge
+    networks:
+      - sb-emulator
+
+  identityserver:
+    container_name: "identityserver"
+    build:
+      context: ..
+      dockerfile: IdentityServer/IdentityServer.Web/Dockerfile
+    ports:
+      - "5050:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: "Development"
+      IdentityServer__IssuerUri: "http://identityserver:8080"
+      IdentityServer__CookieSameSiteMode: "Lax"
+    networks:
+      - sb-emulator
+
+  catalogservice:
+    container_name: "catalogservice"
+    build:
+      context: ..
+      dockerfile: CatalogService/CatalogService.Web/Dockerfile
+    ports:
+      - "5014:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: "Development"
+      ConnectionStrings__Default: "Server=sqledge,1433;Database=CatalogServiceDb;User Id=sa;Password=${MSSQL_SA_PASSWORD};TrustServerCertificate=True;"
+      AzureServiceBus__ConnectionString: "Endpoint=sb://emulator;SharedAccessKeyName=RootManageSharedAccessKey;SharedAccessKey=SAS_KEY_VALUE;UseDevelopmentEmulator=true;"
+      AzureServiceBus__Namespace: "sbemulatorns"
+      AzureServiceBus__ProductUpdateQueue: "product-update-queue"
+      IdentityServer__Authority: "http://identityserver:8080"
+      IdentityServer__ApiScope: "onlineshop.api"
+      IdentityServer__ApiResourceName: "onlineshop"
+    depends_on:
+      - sqledge
+      - emulator
+      - identityserver
+    restart: unless-stopped
+    networks:
+      - sb-emulator
+
+  cartservice:
+    container_name: "cartservice"
+    build:
+      context: ..
+      dockerfile: CartService/CartService.Web/Dockerfile
+    ports:
+      - "5287:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: "Development"
+      AzureServiceBus__ConnectionString: "Endpoint=sb://emulator;SharedAccessKeyName=RootManageSharedAccessKey;SharedAccessKey=SAS_KEY_VALUE;UseDevelopmentEmulator=true;"
+      AzureServiceBus__Namespace: "sbemulatorns"
+      AzureServiceBus__ProductUpdateQueue: "product-update-queue"
+      IdentityServer__Authority: "http://identityserver:8080"
+      IdentityServer__ApiScope: "onlineshop.api"
+      IdentityServer__ApiResourceName: "onlineshop"
+    depends_on:
+      - emulator
+      - identityserver
+    restart: unless-stopped
     networks:
       - sb-emulator
 
