@@ -1,0 +1,10 @@
+#!/bin/sh
+set -e
+
+SOLUTION="06-code-quality/task/OnlineShop.slnx"
+
+echo "pre-push: verifying code format with dotnet format ($SOLUTION)"
+if ! dotnet format "$SOLUTION" --verify-no-changes --verbosity quiet; then
+	echo "Format check failed. Run 'dotnet format $SOLUTION' and commit the changes. Push aborted."
+	exit 1
+fi
