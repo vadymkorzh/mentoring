@@ -47,6 +47,7 @@ public static class Config
             {
                 "https://localhost:7169/scalar/oauth2-redirect",
                 "https://localhost:7216/scalar/oauth2-redirect",
+                "http://localhost:5287/scalar/oauth2-redirect",
             },
             PostLogoutRedirectUris =
             {
