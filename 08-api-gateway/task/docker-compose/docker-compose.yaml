@@ -88,6 +88,22 @@ services:
     networks:
       - sb-emulator
 
+  apigateway:
+    container_name: "apigateway"
+    build:
+      context: ..
+      dockerfile: ApiGateway/ApiGateway.Web/Dockerfile
+    ports:
+      - "5000:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: "Docker"
+    depends_on:
+      - catalogservice
+      - cartservice
+    restart: unless-stopped
+    networks:
+      - sb-emulator
+
 networks:
   sb-emulator:
     driver: bridge

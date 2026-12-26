@@ -1,0 +1,52 @@
+{
+  "Routes": [
+    {
+      "UpstreamPathTemplate": "/api/v{version}/products",
+      "DownstreamPathTemplate": "/api/v{version}/products",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        { "Host": "localhost", "Port": 5014 }
+      ]
+    },
+    {
+      "UpstreamPathTemplate": "/api/v{version}/products/{everything}",
+      "DownstreamPathTemplate": "/api/v{version}/products/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        { "Host": "localhost", "Port": 5014 }
+      ]
+    },
+    {
+      "UpstreamPathTemplate": "/api/v{version}/categories",
+      "DownstreamPathTemplate": "/api/v{version}/categories",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        { "Host": "localhost", "Port": 5014 }
+      ]
+    },
+    {
+      "UpstreamPathTemplate": "/api/v{version}/categories/{everything}",
+      "DownstreamPathTemplate": "/api/v{version}/categories/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        { "Host": "localhost", "Port": 5014 }
+      ]
+    },
+    {
+      "UpstreamPathTemplate": "/api/v{version}/carts",
+      "DownstreamPathTemplate": "/api/v{version}/carts",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        { "Host": "localhost", "Port": 5287 }
+      ]
+    },
+    {
+      "UpstreamPathTemplate": "/api/v{version}/carts/{everything}",
+      "DownstreamPathTemplate": "/api/v{version}/carts/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        { "Host": "localhost", "Port": 5287 }
+      ]
+    }
+  ]
+}
