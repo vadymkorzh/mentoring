@@ -39,6 +39,21 @@ public class ProductController(ProductService productService) : ControllerBase
         }
     }
 
+    [HttpGet("{id:int}/properties")]
+    public async Task<ActionResult<IEnumerable<ProductPropertyDto>>> GetProperties(int id)
+    {
+        try
+        {
+            var product = await _productService.GetAsync(id);
+
+            return Ok(product.ToPropertyDtos());
+        }
+        catch (NotFoundException)
+        {
+            return NotFound();
+        }
+    }
+
     [HttpPost]
     [Authorize(Policy = Policies.ManagerOnly)]
     public async Task<ActionResult<ProductDto>> Add(ProductRequest request)

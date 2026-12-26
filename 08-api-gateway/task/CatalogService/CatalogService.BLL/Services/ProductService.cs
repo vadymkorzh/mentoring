@@ -30,7 +30,7 @@ public class ProductService(IRepository<Product> products, IMessageBusClient mes
     public async Task DeleteAsync(int id)
     {
         _ = await _products.GetAsync(id) ?? throw new NotFoundException(typeof(Product).Name, id);
-        
+
         await _products.DeleteAsync(id);
     }
 
