@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "dgSpecHash": "OZbeWQPm6BA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\07-containerization\\task\\IdentityServer\\IdentityServer.Web\\IdentityServer.Web.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\VadymKorzh\\.nuget\\packages\\duende.identitymodel\\8.1.0\\duende.identitymodel.8.1.0.nupkg.sha512",
+    "C:\\Users\\VadymKorzh\\.nuget\\packages\\duende.identityserver\\8.0.11\\duende.identityserver.8.0.11.nupkg.sha512",
+    "C:\\Users\\VadymKorzh\\.nuget\\packages\\duende.identityserver.storage\\8.0.11\\duende.identityserver.storage.8.0.11.nupkg.sha512",
+    "C:\\Users\\VadymKorzh\\.nuget\\packages\\duende.private.licensing\\2.0.1\\duende.private.licensing.2.0.1.nupkg.sha512",
+    "C:\\Users\\VadymKorzh\\.nuget\\packages\\microsoft.aspnetcore.authentication.openidconnect\\10.0.13\\microsoft.aspnetcore.authentication.openidconnect.10.0.13.nupkg.sha512",
+    "C:\\Users\\VadymKorzh\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.14\\microsoft.aspnetcore.openapi.10.0.14.nupkg.sha512",
+    "C:\\Users\\VadymKorzh\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.2\\microsoft.bcl.cryptography.10.0.2.nupkg.sha512",
+    "C:\\Users\\VadymKorzh\\.nuget\\packages\\microsoft.extensions.caching.hybrid\\10.0.0\\microsoft.extensions.caching.hybrid.10.0.0.nupkg.sha512",
+    "C:\\Users\\VadymKorzh\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.19.2\\microsoft.identitymodel.abstractions.8.19.2.nupkg.sha512",
+    "C:\\Users\\VadymKorzh\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\8.19.2\\microsoft.identitymodel.jsonwebtokens.8.19.2.nupkg.sha512",
+    "C:\\Users\\VadymKorzh\\.nuget\\packages\\microsoft.identitymodel.logging\\8.19.2\\microsoft.identitymodel.logging.8.19.2.nupkg.sha512",
+    "C:\\Users\\VadymKorzh\\.nuget\\packages\\microsoft.identitymodel.protocols\\8.19.2\\microsoft.identitymodel.protocols.8.19.2.nupkg.sha512",
+    "C:\\Users\\VadymKorzh\\.nuget\\packages\\microsoft.identitymodel.protocols.openidconnect\\8.19.2\\microsoft.identitymodel.protocols.openidconnect.8.19.2.nupkg.sha512",
+    "C:\\Users\\VadymKorzh\\.nuget\\packages\\microsoft.identitymodel.tokens\\8.19.2\\microsoft.identitymodel.tokens.8.19.2.nupkg.sha512",
+    "C:\\Users\\VadymKorzh\\.nuget\\packages\\microsoft.identitymodel.tokens.saml\\8.19.2\\microsoft.identitymodel.tokens.saml.8.19.2.nupkg.sha512",
+    "C:\\Users\\VadymKorzh\\.nuget\\packages\\microsoft.identitymodel.xml\\8.19.2\\microsoft.identitymodel.xml.8.19.2.nupkg.sha512",
+    "C:\\Users\\VadymKorzh\\.nuget\\packages\\microsoft.openapi\\2.12.2\\microsoft.openapi.2.12.2.nupkg.sha512",
+    "C:\\Users\\VadymKorzh\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.19.2\\system.identitymodel.tokens.jwt.8.19.2.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+      "projectPath": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\07-containerization\\task\\IdentityServer\\IdentityServer.Web\\IdentityServer.Web.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\07-containerization\\task\\IdentityServer\\IdentityServer.Web\\IdentityServer.Web.csproj",
+      "libraryId": "Microsoft.Bcl.Cryptography",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

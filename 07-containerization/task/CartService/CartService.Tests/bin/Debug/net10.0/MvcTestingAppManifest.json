@@ -1,0 +1,8 @@
+{
+  "CartService.BLL, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\07-containerization\\task\\CartService\\CartService.BLL",
+  "CartService.DAL, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\07-containerization\\task\\CartService\\CartService.DAL",
+  "CartService.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\07-containerization\\task\\CartService\\CartService.Infrastructure",
+  "CartService.Web, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\07-containerization\\task\\CartService\\CartService.Web",
+  "MessageBus.AzureServiceBus, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\07-containerization\\task\\MessageBus\\MessageBus.AzureServiceBus",
+  "MessageBus.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\VadymKorzh\\Documents\\source\\mentoring\\07-containerization\\task\\MessageBus\\MessageBus.Core"
+}
