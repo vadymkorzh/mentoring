@@ -2,6 +2,7 @@ using Asp.Versioning;
 using CatalogService.BLL.Services;
 using CatalogService.Infrastructure.EfCore;
 using CatalogService.Web.Authorization;
+using CatalogService.Web.Caching;
 using CatalogService.Web.Middleware;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 
@@ -45,6 +46,14 @@ builder.Services
     .AddAuthorizationBuilder()
     .AddPolicy(Policies.AdminOnly, policy => policy.RequireRole(Roles.Admin));
 
+builder.Services.AddOutputCache(options =>
+{
+    options.AddPolicy(
+        CachePolicies.EntityList,
+        policy => policy.AddPolicy<AuthenticatedListCachePolicy>().Expire(TimeSpan.FromMinutes(1)),
+        excludeDefaultPolicy: true);
+});
+
 var app = builder.Build();
 
 using (var scope = app.Services.CreateScope())
@@ -57,6 +66,7 @@ app.UseHttpsRedirection();
 app.UseAuthentication();
 app.UseMiddleware<AccessTokenLoggingMiddleware>();
 app.UseAuthorization();
+app.UseOutputCache();
 app.MapControllers();
 app.MapOpenApi().WithDocumentPerVersion();
 

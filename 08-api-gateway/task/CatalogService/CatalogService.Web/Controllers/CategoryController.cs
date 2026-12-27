@@ -2,9 +2,11 @@
 using CatalogService.BLL.Exceptions;
 using CatalogService.BLL.Services;
 using CatalogService.Web.Authorization;
+using CatalogService.Web.Caching;
 using CatalogService.Web.Dtos;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.OutputCaching;
 
 namespace CatalogService.Web.Controllers;
 
@@ -17,6 +19,7 @@ public class CategoryController(CategoryService categoryService) : ControllerBas
     private readonly CategoryService _categoryService = categoryService;
 
     [HttpGet]
+    [OutputCache(PolicyName = CachePolicies.EntityList)]
     public async Task<ActionResult<IEnumerable<CategoryDto>>> List()
     {
         var categories = await _categoryService.ListAsync();

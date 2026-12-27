@@ -48,10 +48,10 @@ public class AuthorizationTests : IClassFixture<TestWebApplicationFactory>
     }
 
     [Fact]
-    public async Task AddProduct_AsManager_ReturnsCreated()
+    public async Task AddProduct_AsAdmin_ReturnsCreated()
     {
         var client = _factory.CreateClient();
-        client.DefaultRequestHeaders.Add(TestAuthHandler.RoleHeader, "Manager");
+        client.DefaultRequestHeaders.Add(TestAuthHandler.RoleHeader, "Admin");
         var request = new ProductRequest { Name = "Tablet", CategoryId = 1, Price = 399.99m, Amount = 3 };
 
         var response = await client.PostAsJsonAsync("/api/v1/products", request);

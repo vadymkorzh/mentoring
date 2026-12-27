@@ -2,9 +2,11 @@ using Asp.Versioning;
 using CatalogService.BLL.Exceptions;
 using CatalogService.BLL.Services;
 using CatalogService.Web.Authorization;
+using CatalogService.Web.Caching;
 using CatalogService.Web.Dtos;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.OutputCaching;
 
 namespace CatalogService.Web.Controllers;
 
@@ -17,6 +19,7 @@ public class ProductController(ProductService productService) : ControllerBase
     private readonly ProductService _productService = productService;
 
     [HttpGet]
+    [OutputCache(PolicyName = CachePolicies.EntityList)]
     public async Task<ActionResult<PagedResultDto<ProductDto>>> List(int page = 1, int pageSize = 20, int? categoryId = null)
     {
         var result = await _productService.ListAsync(page, pageSize, categoryId);

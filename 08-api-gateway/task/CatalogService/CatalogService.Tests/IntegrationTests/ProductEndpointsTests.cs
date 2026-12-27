@@ -12,7 +12,7 @@ public class ProductEndpointsTests : IClassFixture<TestWebApplicationFactory>
     public ProductEndpointsTests(TestWebApplicationFactory factory)
     {
         _client = factory.CreateClient();
-        _client.DefaultRequestHeaders.Add(TestAuthHandler.RoleHeader, "Manager");
+        _client.DefaultRequestHeaders.Add(TestAuthHandler.RoleHeader, "Admin");
     }
 
     [Fact]
