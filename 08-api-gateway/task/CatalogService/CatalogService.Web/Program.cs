@@ -43,7 +43,7 @@ builder.Services
 
 builder.Services
     .AddAuthorizationBuilder()
-    .AddPolicy(Policies.ManagerOnly, policy => policy.RequireRole(Roles.Manager));
+    .AddPolicy(Policies.AdminOnly, policy => policy.RequireRole(Roles.Admin));
 
 var app = builder.Build();
 

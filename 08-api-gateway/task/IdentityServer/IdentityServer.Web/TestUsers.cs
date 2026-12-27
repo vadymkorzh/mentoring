@@ -10,13 +10,13 @@ public static class TestUsers
         new TestUser
         {
             SubjectId = "1",
-            Username = "manager",
-            Password = "Manager123!",
+            Username = "admin",
+            Password = "Admin123!",
             Claims =
             [
-                new Claim("name", "Alice Manager"),
-                new Claim("role", Roles.Manager),
-                .. Permissions.ByRole[Roles.Manager]
+                new Claim("name", "Alice Admin"),
+                new Claim("role", Roles.Admin),
+                .. Permissions.ByRole[Roles.Admin]
                 .Select(permission => new Claim("permission", permission)),
             ],
         },

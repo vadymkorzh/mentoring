@@ -24,9 +24,9 @@ public class JwtRoleMappingTests(JwtRoleMappingTests.Factory factory) : IClassFi
         new(Encoding.UTF8.GetBytes("test-signing-key-at-least-32-bytes-long!"));
 
     [Theory]
-    [InlineData("Manager", HttpStatusCode.Created)]
+    [InlineData("Admin", HttpStatusCode.Created)]
     [InlineData("Store customer", HttpStatusCode.Forbidden)]
-    public async Task AddProduct_WithRealJwt_RoleClaimIsHonoredByManagerOnlyPolicy(string role, HttpStatusCode expected)
+    public async Task AddProduct_WithRealJwt_RoleClaimIsHonoredByAdminOnlyPolicy(string role, HttpStatusCode expected)
     {
         var client = factory.CreateClient();
         client.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", CreateToken(role));

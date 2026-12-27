@@ -40,7 +40,7 @@ public class CategoryController(CategoryService categoryService) : ControllerBas
     }
 
     [HttpPost]
-    [Authorize(Policy = Policies.ManagerOnly)]
+    [Authorize(Policy = Policies.AdminOnly)]
     public async Task<ActionResult<CategoryDto>> Add(CategoryRequest request)
     {
         var category = await _categoryService.AddAsync(request.ToEntity());
@@ -59,7 +59,7 @@ public class CategoryController(CategoryService categoryService) : ControllerBas
     }
 
     [HttpPut("{id:int}")]
-    [Authorize(Policy = Policies.ManagerOnly)]
+    [Authorize(Policy = Policies.AdminOnly)]
     public async Task<IActionResult> Update(int id, CategoryRequest request)
     {
         try
@@ -75,7 +75,7 @@ public class CategoryController(CategoryService categoryService) : ControllerBas
     }
 
     [HttpDelete("{id:int}")]
-    [Authorize(Policy = Policies.ManagerOnly)]
+    [Authorize(Policy = Policies.AdminOnly)]
     public async Task<IActionResult> Delete(int id)
     {
         try

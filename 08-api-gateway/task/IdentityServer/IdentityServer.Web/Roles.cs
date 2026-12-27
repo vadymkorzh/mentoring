@@ -2,7 +2,7 @@ namespace IdentityServer.Web;
 
 public static class Roles
 {
-    public const string Manager = "Manager";
+    public const string Admin = "Admin";
     public const string StoreCustomer = "Store customer";
 }
 
@@ -15,7 +15,7 @@ public static class Permissions
 
     public static readonly IReadOnlyDictionary<string, string[]> ByRole = new Dictionary<string, string[]>
     {
-        [Roles.Manager] = [Read, Create, Update, Delete],
+        [Roles.Admin] = [Read, Create, Update, Delete],
         [Roles.StoreCustomer] = [Read],
     };
 }

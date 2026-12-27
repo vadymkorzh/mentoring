@@ -55,7 +55,7 @@ public class ProductController(ProductService productService) : ControllerBase
     }
 
     [HttpPost]
-    [Authorize(Policy = Policies.ManagerOnly)]
+    [Authorize(Policy = Policies.AdminOnly)]
     public async Task<ActionResult<ProductDto>> Add(ProductRequest request)
     {
         var product = await _productService.AddAsync(request.ToEntity());
@@ -74,7 +74,7 @@ public class ProductController(ProductService productService) : ControllerBase
     }
 
     [HttpPut("{id:int}")]
-    [Authorize(Policy = Policies.ManagerOnly)]
+    [Authorize(Policy = Policies.AdminOnly)]
     public async Task<IActionResult> Update(int id, ProductRequest request)
     {
         try
@@ -90,7 +90,7 @@ public class ProductController(ProductService productService) : ControllerBase
     }
 
     [HttpDelete("{id:int}")]
-    [Authorize(Policy = Policies.ManagerOnly)]
+    [Authorize(Policy = Policies.AdminOnly)]
     public async Task<IActionResult> Delete(int id)
     {
         try
