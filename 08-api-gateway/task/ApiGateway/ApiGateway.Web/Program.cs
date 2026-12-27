@@ -1,4 +1,4 @@
-using MMLib.SwaggerForOcelot.DependencyInjection;
+using ApiGateway.Web.Swagger;
 using Ocelot.DependencyInjection;
 using Ocelot.Middleware;
 
@@ -16,7 +16,11 @@ var app = builder.Build();
 
 app.UseHttpsRedirection();
 
-app.UseSwaggerForOcelotUI(options => options.PathToSwaggerGenerator = "/swagger/docs");
+app.UseSwaggerForOcelotUI(options =>
+{
+    options.PathToSwaggerGenerator = "/swagger/docs";
+    options.ReConfigureUpstreamSwaggerJson = (_, swaggerJson) => BearerSecuritySchemeInjector.Inject(swaggerJson);
+});
 
 await app.UseOcelot();
 
