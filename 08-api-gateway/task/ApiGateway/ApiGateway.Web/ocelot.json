@@ -6,7 +6,8 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         { "Host": "localhost", "Port": 5014 }
-      ]
+      ],
+      "SwaggerKey": "catalog"
     },
     {
       "UpstreamPathTemplate": "/api/v{version}/products/{id}/properties",
@@ -17,7 +18,8 @@
       "DownstreamHostAndPorts": [
         { "Host": "localhost", "Port": 5014 }
       ],
-      "Key": "ProductProperties"
+      "Key": "ProductProperties",
+      "SwaggerKey": "catalog"
     },
     {
       "UpstreamPathTemplate": "/api/v{version}/products/{id}/",
@@ -28,7 +30,8 @@
       "DownstreamHostAndPorts": [
         { "Host": "localhost", "Port": 5014 }
       ],
-      "Key": "Product"
+      "Key": "Product",
+      "SwaggerKey": "catalog"
     },
     {
       "UpstreamPathTemplate": "/api/v{version}/products/{everything}",
@@ -37,7 +40,8 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         { "Host": "localhost", "Port": 5014 }
-      ]
+      ],
+      "SwaggerKey": "catalog"
     },
     {
       "UpstreamPathTemplate": "/api/v{version}/categories",
@@ -45,7 +49,8 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         { "Host": "localhost", "Port": 5014 }
-      ]
+      ],
+      "SwaggerKey": "catalog"
     },
     {
       "UpstreamPathTemplate": "/api/v{version}/categories/{everything}",
@@ -54,7 +59,8 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         { "Host": "localhost", "Port": 5014 }
-      ]
+      ],
+      "SwaggerKey": "catalog"
     },
     {
       "UpstreamPathTemplate": "/api/v{version}/carts",
@@ -62,7 +68,8 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         { "Host": "localhost", "Port": 5287 }
-      ]
+      ],
+      "SwaggerKey": "cart"
     },
     {
       "UpstreamPathTemplate": "/api/v{version}/carts/{everything}",
@@ -71,13 +78,29 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         { "Host": "localhost", "Port": 5287 }
-      ]
+      ],
+      "SwaggerKey": "cart"
     }
   ],
   "Aggregates": [
     {
       "UpstreamPathTemplate": "/api/v{version}/products/{id}/full",
       "RouteKeys": [ "Product", "ProductProperties" ]
+    }
+  ],
+  "SwaggerEndPoints": [
+    {
+      "Key": "catalog",
+      "Config": [
+        { "Name": "Catalog API", "Version": "1", "Url": "http://localhost:5014/openapi/v1.json" }
+      ]
+    },
+    {
+      "Key": "cart",
+      "Config": [
+        { "Name": "Cart API v1", "Version": "1", "Url": "http://localhost:5287/openapi/v1.json" },
+        { "Name": "Cart API v2", "Version": "2", "Url": "http://localhost:5287/openapi/v2.json" }
+      ]
     }
   ]
 }

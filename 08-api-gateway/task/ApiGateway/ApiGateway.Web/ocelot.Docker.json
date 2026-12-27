@@ -8,5 +8,18 @@
     { "DownstreamHostAndPorts": [ { "Host": "catalogservice", "Port": 8080 } ] },
     { "DownstreamHostAndPorts": [ { "Host": "cartservice", "Port": 8080 } ] },
     { "DownstreamHostAndPorts": [ { "Host": "cartservice", "Port": 8080 } ] }
+  ],
+  "SwaggerEndPoints": [
+    {
+      "Config": [
+        { "Url": "http://catalogservice:8080/openapi/v1.json" }
+      ]
+    },
+    {
+      "Config": [
+        { "Url": "http://cartservice:8080/openapi/v1.json" },
+        { "Url": "http://cartservice:8080/openapi/v2.json" }
+      ]
+    }
   ]
 }
