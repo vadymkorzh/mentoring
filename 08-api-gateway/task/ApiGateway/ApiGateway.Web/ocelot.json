@@ -9,7 +9,30 @@
       ]
     },
     {
+      "UpstreamPathTemplate": "/api/v{version}/products/{id}/properties",
+      "UpstreamHttpMethod": [ "Get" ],
+      "Priority": 1,
+      "DownstreamPathTemplate": "/api/v{version}/products/{id}/properties",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        { "Host": "localhost", "Port": 5014 }
+      ],
+      "Key": "ProductProperties"
+    },
+    {
+      "UpstreamPathTemplate": "/api/v{version}/products/{id}/",
+      "UpstreamHttpMethod": [ "Get" ],
+      "Priority": 1,
+      "DownstreamPathTemplate": "/api/v{version}/products/{id}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        { "Host": "localhost", "Port": 5014 }
+      ],
+      "Key": "Product"
+    },
+    {
       "UpstreamPathTemplate": "/api/v{version}/products/{everything}",
+      "Priority": 0,
       "DownstreamPathTemplate": "/api/v{version}/products/{everything}",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
@@ -26,6 +49,7 @@
     },
     {
       "UpstreamPathTemplate": "/api/v{version}/categories/{everything}",
+      "Priority": 0,
       "DownstreamPathTemplate": "/api/v{version}/categories/{everything}",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
@@ -42,11 +66,18 @@
     },
     {
       "UpstreamPathTemplate": "/api/v{version}/carts/{everything}",
+      "Priority": 0,
       "DownstreamPathTemplate": "/api/v{version}/carts/{everything}",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         { "Host": "localhost", "Port": 5287 }
       ]
+    }
+  ],
+  "Aggregates": [
+    {
+      "UpstreamPathTemplate": "/api/v{version}/products/{id}/full",
+      "RouteKeys": [ "Product", "ProductProperties" ]
     }
   ]
 }

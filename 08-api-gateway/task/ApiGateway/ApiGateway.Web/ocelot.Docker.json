@@ -4,6 +4,8 @@
     { "DownstreamHostAndPorts": [ { "Host": "catalogservice", "Port": 8080 } ] },
     { "DownstreamHostAndPorts": [ { "Host": "catalogservice", "Port": 8080 } ] },
     { "DownstreamHostAndPorts": [ { "Host": "catalogservice", "Port": 8080 } ] },
+    { "DownstreamHostAndPorts": [ { "Host": "catalogservice", "Port": 8080 } ] },
+    { "DownstreamHostAndPorts": [ { "Host": "catalogservice", "Port": 8080 } ] },
     { "DownstreamHostAndPorts": [ { "Host": "cartservice", "Port": 8080 } ] },
     { "DownstreamHostAndPorts": [ { "Host": "cartservice", "Port": 8080 } ] }
   ]

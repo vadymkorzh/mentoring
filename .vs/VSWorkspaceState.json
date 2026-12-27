@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\08-api-gateway",
+    "\\08-api-gateway\\task",
+    "\\08-api-gateway\\task\\CatalogService",
+    "\\08-api-gateway\\task\\CatalogService\\CatalogService.Tests",
+    "\\08-api-gateway\\task\\CatalogService\\CatalogService.Tests\\IntegrationTests",
+    "\\08-api-gateway\\task\\CatalogService\\CatalogService.Tests\\UnitTests",
+    "\\08-api-gateway\\task\\CatalogService\\CatalogService.Web",
+    "\\08-api-gateway\\task\\CatalogService\\CatalogService.Web\\Controllers",
+    "\\08-api-gateway\\task\\CatalogService\\CatalogService.Web\\Dtos"
+  ],
+  "SelectedNode": "\\08-api-gateway\\task\\CatalogService\\CatalogService.Tests\\UnitTests\\ProductServiceTests.cs",
+  "PreviewInSolutionExplorer": false
+}
