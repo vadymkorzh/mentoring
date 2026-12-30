@@ -1,0 +1,28 @@
+@page
+@model IdentityServer.Web.Pages.Logout.LoggedOut
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Logged out</title>
+    @if (Model.View.PostLogoutRedirectUri != null)
+    {
+        <meta http-equiv="refresh" content="5;url=@Model.View.PostLogoutRedirectUri" />
+    }
+</head>
+<body>
+    <h1>Logged out</h1>
+    <p>You have successfully logged out.</p>
+    @if (Model.View.PostLogoutRedirectUri != null)
+    {
+        <p>Redirecting to <a href="@Model.View.PostLogoutRedirectUri">@(Model.View.ClientName ?? Model.View.PostLogoutRedirectUri)</a>...</p>
+    }
+    @if (Model.View.SignOutIframeUrl != null)
+    {
+        <iframe src="@Model.View.SignOutIframeUrl" style="display:none"></iframe>
+    }
+</body>
+</html>
